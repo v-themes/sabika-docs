@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>دليل استخدام ثيم سبيكة — متاجر سبائك الذهب والمجوهرات على سلة</title>
-  <meta name="description" content="الدليل الرسمي لتثبيت وإعداد ثيم سبيكة لمتاجر سبائك الذهب والمجوهرات على منصة سلة: شرح الإعدادات الـ 29، المكونات الـ 15، مقاسات الصور، والأسئلة الشائعة.">
+  <meta name="description" content="دليل سريع وواضح لثيم سبيكة لمتاجر سبائك الذهب والمجوهرات على سلة: معاينات التصميم، خطوات التثبيت، الإعدادات الـ 29، المكونات الـ 15، ومقاسات الصور.">
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="canonical" href="https://v-themes.github.io/sabika-docs/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="دليل استخدام ثيم سبيكة لمتاجر سبائك الذهب والمجوهرات">
-  <meta property="og:description" content="دليل شامل لكل إعداد ومكوّن ومقاس صورة في ثيم سبيكة على منصة سلة.">
+  <meta property="og:title" content="ثيم سبيكة — دليل الاستخدام لمتاجر سبائك الذهب والمجوهرات">
+  <meta property="og:description" content="استعرض واجهة ثيم سبيكة، خطوات التثبيت، ومرجع الإعدادات والمكونات الـ 15 بدقة.">
   <meta property="og:url" content="https://v-themes.github.io/sabika-docs/">
   <meta property="og:image" content="https://v-themes.github.io/sabika-docs/assets/images/sabika-cover.webp">
   <meta property="og:locale" content="ar_SA">
@@ -21,25 +21,29 @@
 <body>
   <a class="skip-link" href="#main-content">تخطَّ إلى المحتوى</a>
 
-  <header class="vault-header" id="top">
-    <div class="vault-header__inner">
+  <!-- Integrated Dark Vault Top Band: Header + Hero -->
+  <div class="vault-top" id="top">
+    <header class="vault-header">
       <a class="brand" href="#top">
-        <img class="brand__logo" src="assets/images/sabika-logo.webp" width="48" height="48" alt="شعار ثيم سبيكة">
+        <img class="brand__logo" src="assets/images/sabika-logo.webp" width="46" height="46" alt="شعار ثيم سبيكة">
         <span class="brand__text">
           <span class="brand__name">سبيكة</span>
           <span class="brand__tagline">ثيم سلة لمتاجر سبائك الذهب والمجوهرات</span>
         </span>
       </a>
-      <a class="header-support" href="#support">الدعم الفني</a>
-    </div>
-  </header>
+      <nav class="header-nav" aria-label="روابط سريعة">
+        <a class="header-nav__link" href="#getting-started">التثبيت</a>
+        <a class="header-nav__link" href="#theme-settings">الإعدادات</a>
+        <a class="header-nav__link" href="#home-components">المكونات</a>
+        <a class="header-nav__link" href="#faq">الأسئلة</a>
+        <a class="header-support" href="#support">الدعم الفني</a>
+      </nav>
+    </header>
 
-  <main id="main-content" class="vault-shell">
-    <!-- Hero Slab -->
-    <section class="slab hero-slab" aria-labelledby="page-title">
-      <div class="hero-slab__body">
-        <h1 id="page-title">دليل استخدام ثيم سبيكة</h1>
-        <p class="hero-slab__lead">ثيم «سبيكة» مصمّم لمتاجر سبائك الذهب والمجوهرات بأسلوب واضح يبرز الأرقام والوزن والسعر أولًا. يوثّق هذا الدليل كل إعداد ومكوّن رئيسي كما يظهر حرفيًا في محرر ثيمات سلة.</p>
+    <section class="hero-band" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">واجهة ذهب تبرز القطعة والرقم أولًا</h1>
+        <p class="hero-lead">دليل عملي مختصر لتثبيت ثيم سبيكة وضبط إعداداته ومكوناته على منصة سلة — بلا حشو.</p>
         <div class="kpi-strip" aria-label="ملخص محتويات الثيم">
           <div class="kpi-cell">
             <span class="kpi-cell__num">29</span>
@@ -47,7 +51,7 @@
           </div>
           <div class="kpi-cell">
             <span class="kpi-cell__num">15</span>
-            <span class="kpi-cell__label">مكوّنًا للرئيسية</span>
+            <span class="kpi-cell__label">مكوّنًا</span>
           </div>
           <div class="kpi-cell">
             <span class="kpi-cell__num">0.1.0</span>
@@ -55,1100 +59,816 @@
           </div>
         </div>
         <div class="hero-actions">
-          <a class="btn btn--vault" href="#getting-started">خطوات التثبيت</a>
-          <a class="btn btn--well" href="#support">التواصل مع الدعم</a>
+          <a class="btn btn--light" href="#getting-started">ابدأ التثبيت</a>
+          <a class="btn btn--dark-elev" href="#support">تواصل مع الدعم</a>
         </div>
       </div>
       <figure class="hero-figure">
-        <img src="assets/images/sabika-cover.webp" width="1200" height="900" loading="lazy" alt="واجهة ثيم سبيكة على شاشة الكمبيوتر والجوال">
+        <img src="assets/images/sabika-cover.webp" width="1200" height="900" loading="lazy" alt="واجهة ثيم سبيكة على الكمبيوتر والجوال">
       </figure>
     </section>
+  </div>
 
+  <main id="main-content" class="vault-shell">
     <!-- Top Solid Tile Index (No Side Rail) -->
     <nav class="index-section" id="index" aria-label="فهرس الدليل">
       <ul class="index-grid">
-        <li>
-          <a class="index-tile" href="#getting-started">
-            <span class="index-tile__num">01</span>
-            <span class="index-tile__title">البدء السريع</span>
-            <span class="index-tile__meta">4 خطوات</span>
-          </a>
-        </li>
-        <li>
-          <a class="index-tile" href="#theme-settings">
-            <span class="index-tile__num">02</span>
-            <span class="index-tile__title">إعدادات الثيم</span>
-            <span class="index-tile__meta">7 مجموعات · 29 إعدادًا</span>
-          </a>
-        </li>
-        <li>
-          <a class="index-tile" href="#home-components">
-            <span class="index-tile__num">03</span>
-            <span class="index-tile__title">مكونات الصفحة الرئيسية</span>
-            <span class="index-tile__meta">15 مكوّنًا</span>
-          </a>
-        </li>
-        <li>
-          <a class="index-tile" href="#image-sizes">
-            <span class="index-tile__num">04</span>
-            <span class="index-tile__title">المقاسات الموصى بها للصور</span>
-            <span class="index-tile__meta">10 مقاسات</span>
-          </a>
-        </li>
-        <li>
-          <a class="index-tile" href="#faq">
-            <span class="index-tile__num">05</span>
-            <span class="index-tile__title">الأسئلة الشائعة</span>
-            <span class="index-tile__meta">10 إجابات</span>
-          </a>
-        </li>
-        <li>
-          <a class="index-tile" href="#support">
-            <span class="index-tile__num">06</span>
-            <span class="index-tile__title">الدعم الفني</span>
-            <span class="index-tile__meta">واتساب وبريد</span>
-          </a>
-        </li>
+        <li><a class="index-tile" href="#highlights"><span class="index-tile__num">01</span><span class="index-tile__title">نظرة على الواجهة</span><span class="index-tile__meta">4 شاشات</span></a></li>
+        <li><a class="index-tile" href="#getting-started"><span class="index-tile__num">02</span><span class="index-tile__title">خطوات التثبيت</span><span class="index-tile__meta">4 خطوات</span></a></li>
+        <li><a class="index-tile" href="#theme-settings"><span class="index-tile__num">03</span><span class="index-tile__title">إعدادات الثيم</span><span class="index-tile__meta">29 إعدادًا</span></a></li>
+        <li><a class="index-tile" href="#home-components"><span class="index-tile__num">04</span><span class="index-tile__title">مكونات الرئيسية</span><span class="index-tile__meta">15 مكوّنًا</span></a></li>
+        <li><a class="index-tile" href="#image-sizes"><span class="index-tile__num">05</span><span class="index-tile__title">مقاسات الصور</span><span class="index-tile__meta">10 مقاسات</span></a></li>
+        <li><a class="index-tile" href="#faq"><span class="index-tile__num">06</span><span class="index-tile__title">الأسئلة والدعم</span><span class="index-tile__meta">10 إجابات</span></a></li>
       </ul>
     </nav>
 
-    <!-- 01. البدء السريع -->
-    <section class="vault-section" id="getting-started" aria-labelledby="h-getting-started">
+    <!-- Visual Showcase of Sabika (4 real studio covers) -->
+    <section class="vault-section" id="highlights" aria-labelledby="h-highlights">
       <div class="section-bar">
         <div class="section-bar__heading">
           <span class="section-bar__num">01</span>
-          <h2 id="h-getting-started">البدء السريع</h2>
+          <h2 id="h-highlights">نظرة على الواجهة</h2>
         </div>
-        <p class="section-bar__lead">جهّز متجرك وانشر ثيم سبيكة في أربع خطوات من لوحة تحكم سلة.</p>
+        <p class="section-bar__lead">لقطات فعلية من ثيم سبيكة على الكمبيوتر والجوال.</p>
+      </div>
+      <div class="showcase-grid">
+        <figure class="showcase-card">
+          <img src="assets/images/sabika-cover-product.webp" width="1200" height="900" loading="lazy" alt="صفحة المنتج في ثيم سبيكة على اللابتوب والجوال">
+          <figcaption class="showcase-card__body">
+            <h3 class="showcase-card__title">صفحة منتج واضحة</h3>
+            <p class="showcase-card__text">صورة كبيرة، خيارات المقاس، السعر والخصم وموعد انتهاء العرض في نظرة واحدة.</p>
+          </figcaption>
+        </figure>
+        <figure class="showcase-card">
+          <img src="assets/images/sabika-cover-reels.webp" width="1200" height="900" loading="lazy" alt="مقاطع ريلز وآراء العملاء والأسئلة الشائعة في ثيم سبيكة">
+          <figcaption class="showcase-card__body">
+            <h3 class="showcase-card__title">ريلز وآراء العملاء</h3>
+            <p class="showcase-card__text">مقاطع قصيرة تعرض القطعة وهي تتحرك، وآراء العملاء والأسئلة الشائعة بتصميم الثيم.</p>
+          </figcaption>
+        </figure>
+        <figure class="showcase-card">
+          <img src="assets/images/sabika-cover-dark.webp" width="1200" height="900" loading="lazy" alt="الوضع الداكن والمعاينة السريعة في ثيم سبيكة">
+          <figcaption class="showcase-card__body">
+            <h3 class="showcase-card__title">وضع داكن ومعاينة سريعة</h3>
+            <p class="showcase-card__text">وضع فاتح وداكن يختاره التاجر، ومعاينة سريعة تضيف للسلة دون مغادرة الصفحة.</p>
+          </figcaption>
+        </figure>
+        <figure class="showcase-card">
+          <img src="assets/images/sabika-cover-mobile.webp" width="1200" height="900" loading="lazy" alt="أربع شاشات من ثيم سبيكة مصممة للجوال أولًا">
+          <figcaption class="showcase-card__body">
+            <h3 class="showcase-card__title">مصمَّم للجوال أولًا</h3>
+            <p class="showcase-card__text">شريط تنقل سفلي، بطاقات واضحة، وأزرار سهلة اللمس على كل صفحة.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Getting Started: 4-Column Horizontal Steps -->
+    <section class="vault-section" id="getting-started" aria-labelledby="h-getting-started">
+      <div class="section-bar">
+        <div class="section-bar__heading">
+          <span class="section-bar__num">02</span>
+          <h2 id="h-getting-started">خطوات التثبيت</h2>
+        </div>
+        <p class="section-bar__lead">من متجر ثيمات سلة إلى النشر المباشر.</p>
       </div>
       <ol class="steps-grid">
-        <li class="step-slab">
-          <span class="step-slab__num">01</span>
-          <div>
-            <h3>تثبيت الثيم من متجر ثيمات سلة</h3>
-            <p>من لوحة تحكم متجرك، افتح متجر الثيمات وابحث عن «سبيكة» ثم ثبّته ليظهر في قائمة ثيمات متجرك:</p>
-            <div class="crumb-row" aria-label="مسار التثبيت">
-              <span class="crumb-chip">لوحة التحكم</span>
-              <span class="crumb-sep" aria-hidden="true">‹</span>
-              <span class="crumb-chip">متجر الثيمات</span>
-              <span class="crumb-sep" aria-hidden="true">‹</span>
-              <span class="crumb-chip">بحث: سبيكة</span>
-              <span class="crumb-sep" aria-hidden="true">‹</span>
-              <span class="crumb-chip">التثبيت</span>
-            </div>
-            <p>يقرأ الثيم لون متجرك الأساسي وخطه تلقائيًا من إعدادات سلة بمجرد التثبيت.</p>
+        <li class="step-card">
+          <span class="step-card__num">01</span>
+          <h3>ثبّت الثيم</h3>
+          <div class="crumb-row" aria-label="مسار التثبيت">
+            <span class="crumb-chip">متجر الثيمات</span>
+            <span class="crumb-sep" aria-hidden="true">‹</span>
+            <span class="crumb-chip">سبيكة</span>
+            <span class="crumb-sep" aria-hidden="true">‹</span>
+            <span class="crumb-chip">التثبيت</span>
+          </div>
+          <p>يتبع الثيم لون متجرك وخطه تلقائيًا من أول تثبيت.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-card__num">02</span>
+          <h3>افتح المحرر</h3>
+          <div class="crumb-row" aria-label="مسار فتح المحرر">
+            <span class="crumb-chip">قنوات البيع</span>
+            <span class="crumb-sep" aria-hidden="true">‹</span>
+            <span class="crumb-chip">إدارة الثيمات</span>
+            <span class="crumb-sep" aria-hidden="true">‹</span>
+            <span class="crumb-chip">تخصيص</span>
+          </div>
+          <p>اضغط «تخصيص» بجانب ثيم سبيكة لفتح المحرر المباشر.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-card__num">03</span>
+          <h3>أضف المكونات</h3>
+          <p>اختر أقسام الرئيسية وعدّل الإعدادات والتزم بمقاسات الصور.</p>
+          <div class="step-links">
+            <a href="#theme-settings">الإعدادات</a>
+            <a href="#home-components">المكونات</a>
+            <a href="#image-sizes">المقاسات</a>
           </div>
         </li>
-        <li class="step-slab">
-          <span class="step-slab__num">02</span>
-          <div>
-            <h3>فتح محرر الثيم</h3>
-            <p>انتقل بجانب ثيم سبيكة إلى المحرر المباشر عبر المسار التالي:</p>
-            <div class="crumb-row" aria-label="مسار فتح المحرر">
-              <span class="crumb-chip">قنوات البيع</span>
-              <span class="crumb-sep" aria-hidden="true">‹</span>
-              <span class="crumb-chip">إدارة الثيمات</span>
-              <span class="crumb-sep" aria-hidden="true">‹</span>
-              <span class="crumb-chip">تخصيص</span>
-            </div>
-          </div>
-        </li>
-        <li class="step-slab">
-          <span class="step-slab__num">03</span>
-          <div>
-            <h3>إضافة مكونات الصفحة الرئيسية وضبط الإعدادات</h3>
-            <p>ابدأ بالمكونات المناسبة لمتجرك ثم راجع الإعدادات العامة قبل رفع الصور:</p>
-            <ul class="step-list">
-              <li>أضف ورتّب ما تحتاجه من <a href="#home-components">مكونات الصفحة الرئيسية الـ 15</a> مثل <a href="#comp-enhanced-slider">صور متحركة (محسنة)</a> و<a href="#comp-main-links">مربعات التصنيفات</a> و<a href="#comp-featured-products">منتجات مميزة</a> و<a href="#comp-branches">فروعنا</a>.</li>
-              <li>اضبط <a href="#group-look">الألوان والزوايا</a> و<a href="#group-header">رأس الصفحة وشريط الإعلانات</a> و<a href="#group-card">بطاقات المنتجات</a> من <a href="#theme-settings">إعدادات الثيم</a>.</li>
-              <li>راجع <a href="#image-sizes">المقاسات الموصى بها للصور</a> قبل الرفع حتى تظهر الشرائح والمقاطع بلا قصّ غير مناسب.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="step-slab">
-          <span class="step-slab__num">04</span>
-          <div>
-            <h3>المعاينة والحفظ والنشر</h3>
-            <p>عاين متجرك على الجوال وسطح المكتب، وتأكد من تعبئة بيانات كل مكوّن مضاف (فالمكونات الفارغة تختفي تلقائيًا)، ثم اضغط حفظ ونشر لتفعيل الواجهة لعملائك.</p>
-          </div>
+        <li class="step-card">
+          <span class="step-card__num">04</span>
+          <h3>عاين وانشر</h3>
+          <p>راجع الجوال وسطح المكتب وتأكد من تعبئة كل مكوّن، ثم احفظ وانشر.</p>
         </li>
       </ol>
     </section>
 
-    <!-- 02. إعدادات الثيم -->
+    <!-- Theme Settings: Filterable 7 Groups / 29 Settings -->
     <section class="vault-section" id="theme-settings" aria-labelledby="h-theme-settings">
       <div class="section-bar">
         <div class="section-bar__heading">
-          <span class="section-bar__num">02</span>
+          <span class="section-bar__num">03</span>
           <h2 id="h-theme-settings">إعدادات الثيم</h2>
         </div>
-        <p class="section-bar__lead">جميع الإعدادات الـ 29 كما وردت حرفيًا في ملف تعريف ثيم سبيكة ضمن 7 مجموعات.</p>
+        <p class="section-bar__lead">المرجع الدقيق للإعدادات الـ 29 كما تظهر حرفيًا في محرر سلة.</p>
       </div>
 
-      <nav class="jump-strip" aria-label="الانتقال إلى مجموعات الإعدادات">
-        <a class="jump-link" href="#group-look">الألوان والزوايا</a>
-        <a class="jump-link" href="#group-header">رأس الصفحة وشريط الإعلانات</a>
-        <a class="jump-link" href="#group-home">أقسام الصفحة الرئيسية</a>
-        <a class="jump-link" href="#group-card">بطاقات المنتجات</a>
-        <a class="jump-link" href="#group-product">صفحة المنتج</a>
-        <a class="jump-link" href="#group-listing">التصنيفات ونتائج البحث</a>
-        <a class="jump-link" href="#group-marketing">التسويق والتواصل</a>
-      </nav>
-
-      <!-- Group 1: الألوان والزوايا (3) -->
-      <div class="settings-group" id="group-look">
-        <div class="group-bar">
-          <h3>الألوان والزوايا</h3>
-          <span class="group-bar__count">03</span>
+      <div class="filter-bar" role="group" aria-label="تصفية مجموعات الإعدادات">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn is-active" data-settings-filter="all" aria-pressed="true">الكل (29)</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-look" aria-pressed="false">الألوان والزوايا</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-header" aria-pressed="false">رأس الصفحة وشريط الإعلانات</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-home" aria-pressed="false">أقسام الصفحة الرئيسية</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-card" aria-pressed="false">بطاقات المنتجات</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-product" aria-pressed="false">صفحة المنتج</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-listing" aria-pressed="false">التصنيفات ونتائج البحث</button>
+          <button type="button" class="filter-btn" data-settings-filter="group-marketing" aria-pressed="false">التسويق والتواصل</button>
         </div>
+      </div>
+
+      <!-- Group 1 (3) -->
+      <div class="settings-group" id="group-look" data-group-id="group-look">
+        <div class="group-bar"><h3>الألوان والزوايا</h3><span class="group-bar__count">03</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="color_mode">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">وضع الألوان</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">يحدّد ما إذا كان المتجر يفتح بالوضع الفاتح أو الداكن، أو يتبع جهاز الزائر مع زر تبديل يختار منه بنفسه.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> فاتح / داكن / تلقائي مع زر. <strong>الافتراضي:</strong> فاتح.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">وضع الألوان</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">الافتراضي: فاتح</span></div></div>
+            <p class="setting-slab__desc">فاتح، داكن، أو تلقائي مع زر يختار منه الزائر.</p>
+            <p class="setting-slab__meta">الخيارات: فاتح · داكن · تلقائي مع زر</p>
           </article>
-
           <article class="setting-slab" data-setting-id="cut_corners">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">قص زاوية الصور والأزرار</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يقص الزاوية العلوية لصور المنتجات وزر الشراء لتمنح المتجر طابع السبائك المشطوفة. عند الإيقاف تظهر بزوايا مربعة كاملة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">قص زاوية الصور والأزرار</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يقص الزاوية العلوية لصور المنتجات وزر الشراء؛ عند الإيقاف تظهر مربعة.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="heading_mark">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">العلامة تحت العناوين</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">يتحكم في شكل العلامة الظاهرة تحت عناوين أقسام الصفحة الرئيسية.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> شريط مشطوف / خط / بدون. <strong>الافتراضي:</strong> شريط مشطوف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">العلامة تحت العناوين</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">شريط مشطوف</span></div></div>
+            <p class="setting-slab__desc">شكل العلامة تحت عناوين أقسام الرئيسية.</p>
+            <p class="setting-slab__meta">الخيارات: شريط مشطوف · خط · بدون</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 2: رأس الصفحة وشريط الإعلانات (6) -->
-      <div class="settings-group" id="group-header">
-        <div class="group-bar">
-          <h3>رأس الصفحة وشريط الإعلانات</h3>
-          <span class="group-bar__count">06</span>
-        </div>
+      <!-- Group 2 (6) -->
+      <div class="settings-group" id="group-header" data-group-id="group-header">
+        <div class="group-bar"><h3>رأس الصفحة وشريط الإعلانات</h3><span class="group-bar__count">06</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="header_is_sticky">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">تثبيت رأس الصفحة</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يبقى رأس الصفحة ظاهرًا أعلى الشاشة أثناء التمرير، ويُطوى صف التصنيفات بعد أول التمرير لتوسيع مساحة العرض.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">تثبيت رأس الصفحة</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يبقى رأس الصفحة ظاهرًا أثناء التمرير ويُطوى صف التصنيفات بعد أول التمرير.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="header_overlay_home">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">رأس الصفحة فوق أول قسم في الرئيسية</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يضع رأس الصفحة فوق أول قسم في الصفحة الرئيسية؛ يعمل عندما يكون أول قسم سلايدر بعرض كامل وبه صورة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">رأس الصفحة فوق أول قسم في الرئيسية</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">يعمل عندما يكون أول قسم سلايدر بعرض كامل وبه صورة.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="header_alt_logo">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">شعار بديل</h4>
-              <span class="setting-slab__type">صورة (اختيارية)</span>
-            </div>
-            <p class="setting-slab__desc">نسخة فاتحة من الشعار تظهر فوق صورة الواجهة، وفي تذييل الصفحة الداكن، وفي الوضع الداكن.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> فارغ (يُستخدم الشعار الأساسي للمتجر).</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">شعار بديل</h4><div class="setting-slab__badges"><span class="badge">صورة</span><span class="badge badge--def">فارغ</span></div></div>
+            <p class="setting-slab__desc">نسخة فاتحة للواجهة المصوّرة والتذييل الداكن والوضع الداكن.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="header_logo_size">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">حجم الشعار</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">خيار «كبير» يكبّر مساحة الشعار ويرفع ارتفاع رأس الصفحة ليناسب الشعار الطولي أو المربع، ويعود للارتفاع العادي عند التمرير على الكمبيوتر.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> عادي / كبير. <strong>الافتراضي:</strong> عادي.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">حجم الشعار</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">عادي</span></div></div>
+            <p class="setting-slab__desc">«كبير» يناسب الشعار الطولي أو المربع، ويعود للارتفاع العادي عند التمرير على الكمبيوتر.</p>
+            <p class="setting-slab__meta">الخيارات: عادي · كبير</p>
           </article>
-
           <article class="setting-slab" data-setting-id="announcement_items">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">أسطر شريط الإعلانات</h4>
-              <span class="setting-slab__type">مجموعة (حتى 8)</span>
-            </div>
-            <p class="setting-slab__desc">شريط داكن يظهر أعلى كل الصفحات حتى 8 أسطر. يتحرك فقط إذا كانت الأسطر أطول من عرض الشاشة ويستطيع الزائر إيقافه. احذف كل الأسطر لإخفائه.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">أسطر شريط الإعلانات</h4><div class="setting-slab__badges"><span class="badge">مجموعة (1–8)</span><span class="badge badge--def">فارغ</span></div></div>
+            <p class="setting-slab__desc">شريط داكن أعلى كل الصفحات؛ يتحرك فقط عند تجاوز العرض ويمكن إيقافه. امسح الأسطر لإخفائه.</p>
             <ul class="setting-slab__subfields">
-              <li><strong>النص</strong> (مطلوب، متعدد اللغات): حتى 60 حرفًا.</li>
-              <li><strong>الرابط (اختياري)</strong> (قائمة روابط متغيرة): وجهة اختيارية عند النقر على الإعلان.</li>
+              <li><strong>النص</strong> (مطلوب، حتى 60 حرفًا)</li>
+              <li><strong>الرابط (اختياري)</strong></li>
             </ul>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> فارغ (مخفي حتى تضيف سطرًا).</p>
           </article>
-
           <article class="setting-slab" data-setting-id="announcement_speed">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">سرعة حركة شريط الإعلانات</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">تضبط سرعة تمرير شريط الإعلانات العلوي، وتُستخدم فقط عندما تكون الأسطر أطول من عرض الشاشة.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> بطيئة / متوسطة / سريعة. <strong>الافتراضي:</strong> متوسطة.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">سرعة حركة شريط الإعلانات</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">متوسطة</span></div></div>
+            <p class="setting-slab__desc">تُطبَّق فقط عندما تكون الأسطر أطول من عرض الشاشة.</p>
+            <p class="setting-slab__meta">الخيارات: بطيئة · متوسطة · سريعة</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 3: أقسام الصفحة الرئيسية (2) -->
-      <div class="settings-group" id="group-home">
-        <div class="group-bar">
-          <h3>أقسام الصفحة الرئيسية</h3>
-          <span class="group-bar__count">02</span>
-        </div>
+      <!-- Group 3 (2) -->
+      <div class="settings-group" id="group-home" data-group-id="group-home">
+        <div class="group-bar"><h3>أقسام الصفحة الرئيسية</h3><span class="group-bar__count">02</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="vertical_fixed_products">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">إعداد متوارث في ملف تعريف الثيم لمربع المنتجات الثابتة. في شيفرة سبيكة الحالية لا يُقرأ هذا المفتاح مباشرة وتُعرض البطاقات بالوضع العمودي دائمًا.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">مفتاح متوارث لا يُقرأ مباشرة في شيفرة سبيكة الحالية؛ تُعرض البطاقات عمودية دائمًا.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="is_more_button_enabled">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">زر «عرض الكل» في أقسام الرئيسية</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">إعداد متوارث في ملف تعريف الثيم دون قيمة افتراضية صريحة. تدير أقسام المنتجات والماركات والمدونة رابط «عرض الكل» تلقائيًا عند توفر وجهة مناسبة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> غير محدّد في ملف إعدادات الثيم.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">زر «عرض الكل» في أقسام الرئيسية</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge">بلا قيمة افتراضية</span></div></div>
+            <p class="setting-slab__desc">مفتاح متوارث؛ تدير الأقسام رابط «عرض الكل» تلقائيًا عند توفر وجهة مناسبة.</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 4: بطاقات المنتجات (7) -->
-      <div class="settings-group" id="group-card">
-        <div class="group-bar">
-          <h3>بطاقات المنتجات</h3>
-          <span class="group-bar__count">07</span>
-        </div>
+      <!-- Group 4 (7) -->
+      <div class="settings-group" id="group-card" data-group-id="group-card">
+        <div class="group-bar"><h3>بطاقات المنتجات</h3><span class="group-bar__count">07</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="product_card_img_ratio">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">شكل صورة البطاقة</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">مربعة تناسب أغلب الصور، والطولية للمنتجات المصوّرة واقفة، والأفقية للمنتجات العريضة.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> مربعة (1:1) / مستطيلة أفقية (4:3) / طولية (3:4). <strong>الافتراضي:</strong> مربعة (1:1).</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">شكل صورة البطاقة</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">مربعة (1:1)</span></div></div>
+            <p class="setting-slab__desc">نسبة إطار الصورة في كل بطاقة لتوحيد صف المنتجات.</p>
+            <p class="setting-slab__meta">الخيارات: مربعة (1:1) · مستطيلة أفقية (4:3) · طولية (3:4)</p>
           </article>
-
           <article class="setting-slab" data-setting-id="product_card_img_fit">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">ملاءمة الصورة داخل البطاقة</h4>
-              <span class="setting-slab__type">قائمة منسدلة</span>
-            </div>
-            <p class="setting-slab__desc">كاملة تُظهر الصورة كلها داخل الإطار دون قصّ، وملء الإطار تغطي الإطار كله وقد تُقص أطرافها. إذا حدّد المتجر طريقة عرض الصور من إعداداته فهي التي تُطبَّق.</p>
-            <p class="setting-slab__meta"><strong>الخيارات:</strong> الصورة كاملة (Contain) / ملء الإطار (Cover). <strong>الافتراضي:</strong> الصورة كاملة (Contain).</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">ملاءمة الصورة داخل البطاقة</h4><div class="setting-slab__badges"><span class="badge">قائمة</span><span class="badge badge--def">Contain</span></div></div>
+            <p class="setting-slab__desc">كاملة دون قصّ، أو ملء الإطار وقد تُقص أطرافها (إعداد متجرك في سلة له الأولوية إن حُدِّد).</p>
+            <p class="setting-slab__meta">الخيارات: الصورة كاملة (Contain) · ملء الإطار (Cover)</p>
           </article>
-
           <article class="setting-slab" data-setting-id="card_add_to_cart">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">صف الإضافة للسلة في البطاقة</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">صف أسفل البطاقة يضيف المنتج إلى السلة مباشرة، أو يفتح خياراته إن كان له خيارات.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">صف الإضافة للسلة في البطاقة</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يضيف المنتج للسلة مباشرة، أو يفتح خياراته إن كان له خيارات.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="notify_when_available_in_card">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">«أعلمني عند التوفر» في البطاقة</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يظهر في صف الإضافة للسلة عندما تنفد كمية المنتج ليتيح للعميل تسجيل تنبيه التوفر.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">«أعلمني عند التوفر» في البطاقة</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يظهر في صف الإضافة للسلة للمنتجات التي نفدت كميتها.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="enable_quick_view">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">العرض السريع</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">زر في أسفل البطاقة يعرض تفاصيل المنتج وخياراته دون مغادرة الصفحة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">العرض السريع</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">زر أسفل البطاقة يفتح تفاصيل المنتج وخياراته دون مغادرة الصفحة.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="card_hover_image">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">الصورة الثانية عند مرور المؤشر</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">على الشاشات التي تستخدم الفأرة تظهر صورة المنتج الثانية عند مرور المؤشر فوق البطاقة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">الصورة الثانية عند مرور المؤشر</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">يعرض صورة المنتج الثانية عند تمرير الفأرة على البطاقة.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="product_card_show_weight">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">وزن المنتج في البطاقة</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يُظهر وزن المنتج أسفل اسمه في البطاقة متى كان مسجلًا مع وحدته في بيانات المنتج بسلة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">وزن المنتج في البطاقة</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">يُظهر وزن المنتج أسفل اسمه متى كان مسجلًا مع وحدته في سلة.</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 5: صفحة المنتج (3) -->
-      <div class="settings-group" id="group-product">
-        <div class="group-bar">
-          <h3>صفحة المنتج</h3>
-          <span class="group-bar__count">03</span>
-        </div>
+      <!-- Group 5 (3) -->
+      <div class="settings-group" id="group-product" data-group-id="group-product">
+        <div class="group-bar"><h3>صفحة المنتج</h3><span class="group-bar__count">03</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="show_tags">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">إظهار وسوم المنتج</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يعرض وسوم المنتج (Tags) ضمن تفاصيل صفحة المنتج عند إضافتها له في لوحة تحكم سلة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">إظهار وسوم المنتج</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يعرض وسوم المنتج (Tags) المضافة له في لوحة التحكم.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="sticky_add_to_cart">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">تثبيت زر الإضافة للسلة أثناء التمرير</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يبقي زر الإضافة للسلة مثبتًا أثناء تمرير الزائر داخل صفحة المنتج.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">تثبيت زر الإضافة للسلة أثناء التمرير</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يبقي زر الشراء ظاهرًا أثناء تمرير الزائر داخل صفحة المنتج.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="enable_add_product_toast">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">إشعار الإضافة للسلة</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يُظهر إشعار تأكيد مختصر بعد إضافة المنتج إلى السلة مع رابط للانتقال إلى عرض السلة.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">إشعار الإضافة للسلة</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">إشعار مختصر بعد الإضافة للسلة مع زر عرض السلة.</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 6: التصنيفات ونتائج البحث (1) -->
-      <div class="settings-group" id="group-listing">
-        <div class="group-bar">
-          <h3>التصنيفات ونتائج البحث</h3>
-          <span class="group-bar__count">01</span>
-        </div>
+      <!-- Group 6 (1) -->
+      <div class="settings-group" id="group-listing" data-group-id="group-listing">
+        <div class="group-bar"><h3>التصنيفات ونتائج البحث</h3><span class="group-bar__count">01</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="listing_auto_load">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">تحميل المنتجات تلقائياً عند التمرير</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">عند الإيقاف يظهر زر لتحميل المزيد أسفل المنتجات، وعند التفعيل تُحمَّل المنتجات التالية تلقائيًا مع التمرير.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">تحميل المنتجات تلقائياً عند التمرير</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">عند الإيقاف يظهر زر لتحميل المزيد، وعند التفعيل تُحمَّل تلقائيًا مع التمرير.</p>
           </article>
         </div>
       </div>
 
-      <!-- Group 7: التسويق والتواصل (7) -->
-      <div class="settings-group" id="group-marketing">
-        <div class="group-bar">
-          <h3>التسويق والتواصل</h3>
-          <span class="group-bar__count">07</span>
-        </div>
+      <!-- Group 7 (7) -->
+      <div class="settings-group" id="group-marketing" data-group-id="group-marketing">
+        <div class="group-bar"><h3>التسويق والتواصل</h3><span class="group-bar__count">07</span></div>
         <div class="settings-grid">
           <article class="setting-slab" data-setting-id="enable_contact_button">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">زر التواصل عبر واتساب</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">يظهر في كل الصفحات عند وجود رقم واتساب مسجّل في بيانات التواصل للمتجر.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> مفعّل.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">زر التواصل عبر واتساب</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">مفعّل</span></div></div>
+            <p class="setting-slab__desc">يظهر في كل الصفحات عند وجود رقم واتساب في بيانات المتجر.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="enable_discount_popup">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">تفعيل نافذة الخصم</h4>
-              <span class="setting-slab__type">زر تفعيل</span>
-            </div>
-            <p class="setting-slab__desc">تظهر مرة واحدة لكل زائر، وتظهر من جديد إذا غيّرت الكود. الحقول الخمسة التالية تظهر عند تفعيل هذا الخيار فقط.</p>
-            <p class="setting-slab__meta"><strong>الافتراضي:</strong> متوقف.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">تفعيل نافذة الخصم</h4><div class="setting-slab__badges"><span class="badge">مفتاح</span><span class="badge badge--def">متوقف</span></div></div>
+            <p class="setting-slab__desc">تظهر مرة لكل زائر وتُعاد إذا غيّرت الكود. تُفعّل الحقول الخمسة التالية.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="discount_popup_title">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">العنوان</h4>
-              <span class="setting-slab__type">نص (متعدد اللغات)</span>
-            </div>
-            <p class="setting-slab__desc">عنوان نافذة الخصم (حتى 60 حرفًا).</p>
-            <p class="setting-slab__meta"><strong>شرط الظهور:</strong> عند تفعيل «تفعيل نافذة الخصم». <strong>الافتراضي:</strong> فارغ.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">العنوان</h4><div class="setting-slab__badges"><span class="badge">نص · 60 حرفًا</span><span class="badge">مشروط</span></div></div>
+            <p class="setting-slab__desc">عنوان نافذة الخصم (متعدد اللغات).</p>
           </article>
-
           <article class="setting-slab" data-setting-id="discount_popup_text">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">النص</h4>
-              <span class="setting-slab__type">فقرة (متعددة اللغات)</span>
-            </div>
-            <p class="setting-slab__desc">وصف مختصر يوضّح تفاصيل العرض داخل نافذة الخصم (حتى 160 حرفًا).</p>
-            <p class="setting-slab__meta"><strong>شرط الظهور:</strong> عند تفعيل «تفعيل نافذة الخصم». <strong>الافتراضي:</strong> فارغ.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">النص</h4><div class="setting-slab__badges"><span class="badge">فقرة · 160 حرفًا</span><span class="badge">مشروط</span></div></div>
+            <p class="setting-slab__desc">وصف مختصر للعرض داخل النافذة (متعدد اللغات).</p>
           </article>
-
           <article class="setting-slab" data-setting-id="discount_popup_code">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">كود الخصم</h4>
-              <span class="setting-slab__type">نص</span>
-            </div>
-            <p class="setting-slab__desc">اكتب كودًا موجودًا في التسويق &gt; الكوبونات (حتى 30 حرفًا). الثيم يعرض الكود مع زر نسخ فقط ولا ينشئه.</p>
-            <p class="setting-slab__meta"><strong>شرط الظهور:</strong> عند تفعيل «تفعيل نافذة الخصم». <strong>الافتراضي:</strong> فارغ.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">كود الخصم</h4><div class="setting-slab__badges"><span class="badge">نص · 30 حرفًا</span><span class="badge">مشروط</span></div></div>
+            <p class="setting-slab__desc">كود موجود مسبقًا في التسويق &gt; الكوبونات؛ الثيم يعرضه للنسخ فقط.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="discount_popup_image">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">الصورة (اختيارية)</h4>
-              <span class="setting-slab__type">صورة</span>
-            </div>
-            <p class="setting-slab__desc">صورة اختيارية داخل نافذة الخصم؛ المقاس المناسب 800×1000 بكسل.</p>
-            <p class="setting-slab__meta"><strong>شرط الظهور:</strong> عند تفعيل «تفعيل نافذة الخصم». <strong>الافتراضي:</strong> فارغ.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">الصورة (اختيارية)</h4><div class="setting-slab__badges"><span class="badge">صورة · 800×1000</span><span class="badge">مشروط</span></div></div>
+            <p class="setting-slab__desc">صورة اختيارية داخل نافذة الخصم.</p>
           </article>
-
           <article class="setting-slab" data-setting-id="discount_popup_link">
-            <div class="setting-slab__head">
-              <h4 class="setting-slab__label">رابط زر التسوق (اختياري)</h4>
-              <span class="setting-slab__type">قائمة روابط متغيرة</span>
-            </div>
-            <p class="setting-slab__desc">الصفحة التي ينتقل إليها الزائر عند الضغط على زر «تسوّق الآن» في نافذة الخصم.</p>
-            <p class="setting-slab__meta"><strong>شرط الظهور:</strong> عند تفعيل «تفعيل نافذة الخصم». <strong>الافتراضي:</strong> فارغ.</p>
+            <div class="setting-slab__head"><h4 class="setting-slab__label">رابط زر التسوق (اختياري)</h4><div class="setting-slab__badges"><span class="badge">رابط متغير</span><span class="badge">مشروط</span></div></div>
+            <p class="setting-slab__desc">الوجهة عند الضغط على زر «تسوّق الآن» في النافذة.</p>
           </article>
         </div>
+      </div>
 
-        <div class="app-callout">
+      <div class="app-callout">
+        <div class="app-callout__text">
           <strong>تحديث الأسعار تلقائياً</strong>
-          <p>إذا كانت أسعار منتجاتك تتغير باستمرار، يمكن لتطبيق «سبيكة» تحديثها دون تعديل كل منتج بيدك (تطبيق مستقل في متجر تطبيقات سلة).</p>
-          <a href="https://apps.salla.sa/ar/app/2145441399" target="_blank" rel="noopener noreferrer">عرض التطبيق في متجر تطبيقات سلة</a>
+          <span>تطبيق مستقل يحدّث أسعار منتجات الذهب تلقائيًا دون تعديل كل منتج بيدك.</span>
         </div>
+        <a class="btn btn--light btn--sm" href="https://apps.salla.sa/ar/app/2145441399" target="_blank" rel="noopener noreferrer">عرض التطبيق في متجر سلة</a>
       </div>
     </section>
 
-    <!-- 03. مكونات الصفحة الرئيسية -->
+    <!-- Home Components: Filterable 2-Column Visual Gallery (15) -->
     <section class="vault-section" id="home-components" aria-labelledby="h-home-components">
       <div class="section-bar">
         <div class="section-bar__heading">
-          <span class="section-bar__num">03</span>
+          <span class="section-bar__num">04</span>
           <h2 id="h-home-components">مكونات الصفحة الرئيسية</h2>
         </div>
-        <p class="section-bar__lead">جميع المكونات الـ 15 بالترتيب الوارد في ملف تعريف الثيم مع معاينة محلية وجدول الحقول الكامل.</p>
+        <p class="section-bar__lead">15 مكوّنًا بالترتيب الوارد في ملف تعريف الثيم — افتح «حقول المكوّن» للتفاصيل الكاملة.</p>
       </div>
 
-      <nav class="jump-strip" aria-label="الانتقال إلى مكونات الصفحة الرئيسية">
-        <a class="jump-link" href="#comp-enhanced-slider">01 صور متحركة</a>
-        <a class="jump-link" href="#comp-main-links">02 مربعات التصنيفات</a>
-        <a class="jump-link" href="#comp-featured-products">03 منتجات مميزة</a>
-        <a class="jump-link" href="#comp-flash-discount">04 عروض محدودة</a>
-        <a class="jump-link" href="#comp-slider-products-with-header">05 بنر جانبي</a>
-        <a class="jump-link" href="#comp-enhanced-square-banners">06 صور مربعة</a>
-        <a class="jump-link" href="#comp-brands">07 الماركات</a>
-        <a class="jump-link" href="#comp-custom-testimonials">08 شهادات العملاء</a>
-        <a class="jump-link" href="#comp-blog">09 المدونة</a>
-        <a class="jump-link" href="#comp-faq">10 الأسئلة الشائعة</a>
-        <a class="jump-link" href="#comp-about">11 من نحن</a>
-        <a class="jump-link" href="#comp-guide-steps">12 خطوات إرشادية</a>
-        <a class="jump-link" href="#comp-reels">13 ريلز</a>
-        <a class="jump-link" href="#comp-shop-the-set">14 تسوّق الإطلالة</a>
-        <a class="jump-link" href="#comp-branches">15 فروعنا</a>
-      </nav>
+      <div class="filter-bar" role="group" aria-label="تصفية مكونات الرئيسية">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn is-active" data-comp-filter="all" aria-pressed="true">الكل (15)</button>
+          <button type="button" class="filter-btn" data-comp-filter="media" aria-pressed="false">العرض والبنرات</button>
+          <button type="button" class="filter-btn" data-comp-filter="products" aria-pressed="false">المنتجات والعروض</button>
+          <button type="button" class="filter-btn" data-comp-filter="trust" aria-pressed="false">المحتوى والثقة</button>
+          <button type="button" class="filter-btn" data-comp-filter="interactive" aria-pressed="false">الفيديو والتفاعل</button>
+        </div>
+        <button type="button" class="toggle-all-btn" data-toggle-all-fields aria-expanded="false">عرض كل الحقول</button>
+      </div>
 
-      <!-- 01 enhanced-slider -->
-      <article class="component-slab" id="comp-enhanced-slider" data-component-path="home.enhanced-slider">
-        <div class="component-slab__head">
-          <span class="component-slab__num">01</span>
-          <h3 class="component-slab__title">صور متحركة (محسنة)</h3>
-        </div>
-        <p class="component-slab__purpose">معرض الشرائح الرئيسي في أعلى الصفحة لعرض السبائك أو التشكيلات البارزة مع عنوان ونص قصير وزر، ودعم صورة مخصصة للجوال أو فيديو خلفية صامت.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/enhanced-slider.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن صور متحركة (محسنة) في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن صور متحركة (محسنة)</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>عرض داخل حاوية</td><td class="col-type">زر تفعيل</td><td>يعرض المعرض بعرض محتوى الصفحة بدل امتداده لكامل العرض، وتتبع زواياه إعدادات استدارة الثيم. الافتراضي: متوقف.</td></tr>
-              <tr><td>التنقل التلقائي بين الصور</td><td class="col-type">زر تفعيل</td><td>ينتقل تلقائيًا للشريحة التالية كل بضع ثوانٍ، وعند إيقافه يتنقل الزائر بالأسهم أو السحب. الافتراضي: مفعّل.</td></tr>
-              <tr><td>الشرائح <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة (1–10)</td><td>قائمة الشرائح المعروضة في المعرض.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل شريحة</td></tr>
-              <tr><td>صورة البنر <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>الصورة الرئيسية للشريحة على سطح المكتب.</td></tr>
-              <tr><td>صورة الجوال (اختياري)</td><td class="col-type">صورة</td><td>صورة بنسبة 4:3 تُعرض على الجوال بدل الصورة الرئيسية.</td></tr>
-              <tr><td>فيديو الخلفية (اختياري)</td><td class="col-type">رابط</td><td>رابط يوتيوب أو ملف MP4/WebM بلا صوت. تبقى الصورة ظاهرة حتى يبدأ الفيديو، وتُعرض بدلاً منه لمستخدمي تقليل الحركة.</td></tr>
-              <tr><td>عنوان رئيسي</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان بارز يظهر بسطرين كحد أقصى (حتى 60 حرفًا).</td></tr>
-              <tr><td>نص إضافي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>تفاصيل مختصرة أسفل العنوان (حتى 140 حرفًا).</td></tr>
-              <tr><td>نص الزر (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>نص الزر أسفل النص (حتى 24 حرفًا). اتركه فارغًا لإخفاء الزر.</td></tr>
-              <tr><td>رابط الزر</td><td class="col-type">قائمة روابط</td><td>الوجهة التي ينتقل إليها الزائر عند الضغط على الزر.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> ارفع صورة البنر بمقاس <span class="num">1920×800</span> بكسل مع وضع القطعة الرئيسية في الثلث الأوسط، وصورة الجوال بمقاس <span class="num">1080×810</span> بكسل (4:3).</p>
-      </article>
+      <div class="components-grid">
+        <!-- 01 enhanced-slider -->
+        <article class="component-slab" id="comp-enhanced-slider" data-component-path="home.enhanced-slider" data-category="media">
+          <figure class="component-preview"><img src="assets/images/components/enhanced-slider.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن صور متحركة (محسنة)"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">01</span><h3 class="component-slab__title">صور متحركة (محسنة)</h3></div>
+            <p class="component-slab__purpose">شرائح رئيسية لعرض السبائك أو التشكيلات مع نص وزر وصورة جوال أو فيديو خلفية صامت.</p>
+            <p class="tip-well">المقاس: <span class="num">1920×800</span> (وسط الصورة) · للجوال: <span class="num">1080×810</span>.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>عرض داخل حاوية</td><td class="col-type">مفتاح</td><td>بعرض المحتوى بدل كامل الشاشة (الافتراضي: متوقف).</td></tr>
+                <tr><td>التنقل التلقائي بين الصور</td><td class="col-type">مفتاح</td><td>ينتقل تلقائيًا كل بضع ثوانٍ (الافتراضي: مفعّل).</td></tr>
+                <tr><td>الشرائح <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة 1–10</td><td>قائمة الشرائح.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل شريحة</td></tr>
+                <tr><td>صورة البنر <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>سطح المكتب (1920×800).</td></tr>
+                <tr><td>صورة الجوال (اختياري)</td><td class="col-type">صورة</td><td>4:3 للجوال (1080×810).</td></tr>
+                <tr><td>فيديو الخلفية (اختياري)</td><td class="col-type">رابط</td><td>يوتيوب أو MP4/WebM صامت.</td></tr>
+                <tr><td>عنوان رئيسي</td><td class="col-type">نص · 60</td><td>سطران كحد أقصى.</td></tr>
+                <tr><td>نص إضافي</td><td class="col-type">فقرة · 140</td><td>أسفل العنوان الرئيسي.</td></tr>
+                <tr><td>نص الزر (اختياري)</td><td class="col-type">نص · 24</td><td>اتركه فارغًا لإخفاء الزر.</td></tr>
+                <tr><td>رابط الزر</td><td class="col-type">رابط متغير</td><td>وجهة الزر.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 02 main-links -->
-      <article class="component-slab" id="comp-main-links" data-component-path="home.main-links">
-        <div class="component-slab__head">
-          <span class="component-slab__num">02</span>
-          <h3 class="component-slab__title">مربعات التصنيفات</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض تصنيفات متجرك تلقائيًا أو روابط مخصصة تضيفها بنفسك. تظهر الصور متى توفرت صورة لكل عنصر، وإلا تظهر الأسماء كقائمة مرتبة.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/main-links.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن مربعات التصنيفات في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن مربعات التصنيفات</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «ابدأ من القسم»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>عرض تصنيفات المتجر</td><td class="col-type">زر تفعيل</td><td>يعرض تصنيفات المتجر تلقائيًا. أوقفه لإضافة روابط مخصصة بنفسك. الافتراضي: مفعّل.</td></tr>
-              <tr><td>إظهار الأسماء تحت الصور</td><td class="col-type">زر تفعيل</td><td>أوقفه إذا كانت الصور واضحة بذاتها؛ يبقى الاسم مطلوبًا لقارئ الشاشة ويظهر عند غياب الصور. الافتراضي: مفعّل.</td></tr>
-              <tr><td>التصنيفات</td><td class="col-type">اختيار متعدد<span class="field-cond">عند تفعيل «عرض تصنيفات المتجر»</span></td><td>اتركها فارغة لعرض التصنيفات الرئيسية تلقائيًا. صورة التصنيف تُضاف من إعدادات التصنيف.</td></tr>
-              <tr><td>الروابط</td><td class="col-type">مجموعة (1–24)<span class="field-cond">عند إيقاف «عرض تصنيفات المتجر»</span></td><td>روابط مخصصة مثل: سبائك حسب الوزن أو هدايا حسب السعر.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل رابط مخصص</td></tr>
-              <tr><td>الاسم <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>اسم العنصر (1–40 حرفًا).</td></tr>
-              <tr><td>الرابط</td><td class="col-type">قائمة روابط</td><td>وجهة الرابط. العنصر بلا رابط لا يظهر.</td></tr>
-              <tr><td>الصورة</td><td class="col-type">صورة</td><td>تظهر الصور فقط عندما يكون لكل العناصر صور.</td></tr>
-              <tr><td>وسم قصير (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>سطر صغير تحت الاسم مثل: أقل من 500 (حتى 24 حرفًا).</td></tr>
-              <tr><td>أيقونة (اختياري)</td><td class="col-type">أيقونة</td><td>تظهر في القائمة فقط عندما يكون لكل العناصر أيقونة.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> استخدم صورًا مربعة نحو <span class="num">600×600</span> بكسل بخلفية بيضاء أو شفافة، وأضف صورة لكل عنصر في الصف حتى تظهر المربعات متناسقة.</p>
-      </article>
+        <!-- 02 main-links -->
+        <article class="component-slab" id="comp-main-links" data-component-path="home.main-links" data-category="media">
+          <figure class="component-preview"><img src="assets/images/components/main-links.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن مربعات التصنيفات"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">02</span><h3 class="component-slab__title">مربعات التصنيفات</h3></div>
+            <p class="component-slab__purpose">يعرض تصنيفات المتجر تلقائيًا أو روابط مخصصة؛ تظهر الصور فقط عند توفر صورة لكل عنصر.</p>
+            <p class="tip-well">المقاس للروابط المخصصة: <span class="num">600×600</span> بخلفية بيضاء أو شفافة.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «ابدأ من القسم».</td></tr>
+                <tr><td>عرض تصنيفات المتجر</td><td class="col-type">مفتاح</td><td>أوقفه لإضافة روابط مخصصة (الافتراضي: مفعّل).</td></tr>
+                <tr><td>إظهار الأسماء تحت الصور</td><td class="col-type">مفتاح</td><td>الاسم يبقى لقارئ الشاشة (الافتراضي: مفعّل).</td></tr>
+                <tr><td>التصنيفات</td><td class="col-type">اختيار متعدد<span class="field-cond">عند تفعيل التصنيفات</span></td><td>اتركها فارغة لعرض الرئيسية تلقائيًا.</td></tr>
+                <tr><td>الروابط</td><td class="col-type">مجموعة 1–24<span class="field-cond">عند إيقاف التصنيفات</span></td><td>روابط مخصصة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل رابط مخصص</td></tr>
+                <tr><td>الاسم <span class="field-req">مطلوب</span></td><td class="col-type">نص · 40</td><td>اسم العنصر.</td></tr>
+                <tr><td>الرابط</td><td class="col-type">رابط متغير</td><td>العنصر بلا رابط لا يظهر.</td></tr>
+                <tr><td>الصورة</td><td class="col-type">صورة</td><td>مربعة 600×600.</td></tr>
+                <tr><td>وسم قصير (اختياري)</td><td class="col-type">نص · 24</td><td>مثل: أقل من 500.</td></tr>
+                <tr><td>أيقونة (اختياري)</td><td class="col-type">أيقونة</td><td>في القائمة فقط إذا توفرت للجميع.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 03 featured-products -->
-      <article class="component-slab" id="comp-featured-products" data-component-path="home.featured-products">
-        <div class="component-slab__head">
-          <span class="component-slab__num">03</span>
-          <h3 class="component-slab__title">منتجات مميزة</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض صفوف المنتجات ضمن تبويبات يتنقل العميل بينها مثل: الأكثر طلبًا، وصل حديثًا، هدايا، أو تصنيف أو وسم محدد.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/featured-products.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن منتجات مميزة في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن منتجات مميزة</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>تبويبات المنتجات <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة (1–4)</td><td>أضف من تبويب واحد حتى 4 تبويبات.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل تبويب</td></tr>
-              <tr><td>عنوان التبويب <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>اسم التبويب (1–30 حرفًا).</td></tr>
-              <tr><td>مجموعة منتجات من: <span class="field-req">مطلوب</span></td><td class="col-type">قائمة منسدلة</td><td>تصنيف / الأكثر مبيعا / أحدث المنتجات / منتجات مختارة / الأعلى تقييما / منتجات مع وسم.</td></tr>
-              <tr><td>المنتجات المختارة</td><td class="col-type">اختيار متعدد (حتى 6)<span class="field-cond">عند اختيار «منتجات مختارة»</span></td><td>اختر حتى 6 منتجات محددة.</td></tr>
-              <tr><td>التصنيف</td><td class="col-type">قائمة منسدلة<span class="field-cond">عند اختيار «تصنيف»</span></td><td>اختر التصنيف الذي تُعرض منتجاته.</td></tr>
-              <tr><td>الوسم <span class="field-req">مطلوب</span></td><td class="col-type">قائمة منسدلة<span class="field-cond">عند اختيار «منتجات مع وسم»</span></td><td>اختر وسم المنتجات المراد عرضها.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> اختر أسماء تبويبات موجزة من كلمة أو كلمتين حتى تبقى جميع التبويبات مرتبة في صف واحد على الجوال.</p>
-      </article>
+        <!-- 03 featured-products -->
+        <article class="component-slab" id="comp-featured-products" data-component-path="home.featured-products" data-category="products">
+          <figure class="component-preview"><img src="assets/images/components/featured-products.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن منتجات مميزة"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">03</span><h3 class="component-slab__title">منتجات مميزة</h3></div>
+            <p class="component-slab__purpose">صفوف منتجات في 1 إلى 4 تبويبات: الأكثر مبيعًا، الأحدث، تصنيف، وسم، أو منتجات مختارة.</p>
+            <p class="tip-well">استخدم عناوين تبويبات قصيرة من كلمة أو كلمتين لتناسب شاشة الجوال.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>تبويبات المنتجات <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة 1–4</td><td>تبويبات متبدّلة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل تبويب</td></tr>
+                <tr><td>عنوان التبويب <span class="field-req">مطلوب</span></td><td class="col-type">نص · 30</td><td>اسم التبويب الظاهر.</td></tr>
+                <tr><td>مجموعة منتجات من: <span class="field-req">مطلوب</span></td><td class="col-type">قائمة</td><td>تصنيف / الأكثر مبيعا / أحدث المنتجات / منتجات مختارة / الأعلى تقييما / منتجات مع وسم.</td></tr>
+                <tr><td>المنتجات المختارة</td><td class="col-type">اختيار (6)<span class="field-cond">للمنتجات المختارة</span></td><td>حتى 6 منتجات.</td></tr>
+                <tr><td>التصنيف</td><td class="col-type">قائمة<span class="field-cond">عند اختيار تصنيف</span></td><td>التصنيف المصدر.</td></tr>
+                <tr><td>الوسم <span class="field-req">مطلوب</span></td><td class="col-type">قائمة<span class="field-cond">عند اختيار وسم</span></td><td>وسم المنتجات.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 04 flash-discount -->
-      <article class="component-slab" id="comp-flash-discount" data-component-path="home.flash-discount">
-        <div class="component-slab__head">
-          <span class="component-slab__num">04</span>
-          <h3 class="component-slab__title">عروض لفترة محدودة</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض تلقائيًا المنتجات المخفّضة في متجرك داخل شريط داكن مميز، ويُظهر عدّاد الوقت المتبقي فقط للتخفيضات التي لها تاريخ انتهاء حقيقي في سلة.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/flash-discount.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن عروض لفترة محدودة في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن عروض لفترة محدودة</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا). اتركه فارغًا لاستخدام العنوان الافتراضي «عروض لوقت محدود».</td></tr>
-              <tr><td>نص توضيحي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>سطر أو سطران تحت العنوان (حتى 90 حرفًا).</td></tr>
-              <tr><td>إظهار وقت انتهاء العرض</td><td class="col-type">زر تفعيل</td><td>يظهر فقط للتخفيضات التي لها تاريخ انتهاء في لوحة التحكم. الافتراضي: مفعّل.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> إن لم يوجد في متجرك أي منتج مخفّض يختفي هذا القسم تلقائيًا؛ ولظهور العدّاد أضف تاريخ انتهاء فعلي للتخفيض داخل صفحة المنتج.</p>
-      </article>
+        <!-- 04 flash-discount -->
+        <article class="component-slab" id="comp-flash-discount" data-component-path="home.flash-discount" data-category="products">
+          <figure class="component-preview"><img src="assets/images/components/flash-discount.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن عروض لفترة محدودة"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">04</span><h3 class="component-slab__title">عروض لفترة محدودة</h3></div>
+            <p class="component-slab__purpose">شريط داكن يجمع المنتجات المخفّضة تلقائيًا مع عدّاد حقيقي فقط للتخفيضات ذات تاريخ الانتهاء.</p>
+            <p class="tip-well">يختفي تلقائيًا إن لم يوجد منتج مخفّض في متجرك.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>اتركه فارغًا للافتراضي «عروض لوقت محدود».</td></tr>
+                <tr><td>نص توضيحي</td><td class="col-type">فقرة · 90</td><td>سطر أو سطران تحت العنوان.</td></tr>
+                <tr><td>إظهار وقت انتهاء العرض</td><td class="col-type">مفتاح</td><td>يظهر فقط مع تاريخ انتهاء فعلي (الافتراضي: مفعّل).</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 05 slider-products-with-header -->
-      <article class="component-slab" id="comp-slider-products-with-header" data-component-path="home.slider-products-with-header">
-        <div class="component-slab__head">
-          <span class="component-slab__num">05</span>
-          <h3 class="component-slab__title">منتجات مع بنر جانبي</h3>
-        </div>
-        <p class="component-slab__purpose">يجمع صورة بنر رئيسية بجانب شريط من 1 إلى 8 منتجات مختارة، مع إمكانية اختيار جهة البنر على الشاشات العريضة لتنويع إيقاع الصفحة.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/slider-products-with-header.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن منتجات مع بنر جانبي في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن منتجات مع بنر جانبي</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>صورة الخلفية <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>صورة البنر الجانبي؛ تُقتص طوليًا على الشاشات العريضة و4:3 فوق المنتجات على الجوال.</td></tr>
-              <tr><td>مكان البنر <span class="field-req">مطلوب</span></td><td class="col-type">قائمة منسدلة</td><td>البداية (الافتراضي) أو النهاية على الشاشات العريضة. على الجوال يظهر البنر فوق المنتجات دائمًا.</td></tr>
-              <tr><td>عنوان رئيسي</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان يظهر أسفل صورة البنر (حتى 40 حرفًا).</td></tr>
-              <tr><td>نص توضيحي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>نص قصير أسفل العنوان (حتى 110 حرفًا).</td></tr>
-              <tr><td>منتجات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار متعدد (1–8)</td><td>اختر من منتج واحد حتى 8 منتجات لعرضها بجانب البنر.</td></tr>
-              <tr><td>رابط البنر</td><td class="col-type">قائمة روابط</td><td>يُظهر زرًا أسفل البنر يفتح هذه الوجهة؛ تركه فارغًا يخفي الزر.</td></tr>
-              <tr><td>نص الزر</td><td class="col-type">نص (متعدد اللغات)</td><td>نص الزر (حتى 24 حرفًا). اتركه فارغًا ليظهر بعبارة «عرض الكل» عند اختيار رابط البنر.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> استخدم صورة مربعة نحو <span class="num">1200×1200</span> بكسل وضع العنصر الرئيسي في المنتصف لأن العنوان والزر يظهران أسفل الصورة. ويمكنك تكرار المكوّن بجهتَي «البداية» و«النهاية» للتناوب البصري.</p>
-      </article>
+        <!-- 05 slider-products-with-header -->
+        <article class="component-slab" id="comp-slider-products-with-header" data-component-path="home.slider-products-with-header" data-category="products">
+          <figure class="component-preview"><img src="assets/images/components/slider-products-with-header.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن منتجات مع بنر جانبي"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">05</span><h3 class="component-slab__title">منتجات مع بنر جانبي</h3></div>
+            <p class="component-slab__purpose">بنر رئيسي بجانب 1–8 منتجات مع خيار اختيار جهة البنر (البداية أو النهاية) على الكمبيوتر.</p>
+            <p class="tip-well">المقاس: <span class="num">1200×1200</span> مع وضع العنصر الرئيسي في المنتصف.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>صورة الخلفية <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>1200×1200؛ طولية على الكمبيوتر و4:3 على الجوال.</td></tr>
+                <tr><td>مكان البنر <span class="field-req">مطلوب</span></td><td class="col-type">قائمة</td><td>البداية (افتراضي) أو النهاية على الشاشات العريضة.</td></tr>
+                <tr><td>عنوان رئيسي</td><td class="col-type">نص · 40</td><td>أسفل صورة البنر.</td></tr>
+                <tr><td>نص توضيحي</td><td class="col-type">فقرة · 110</td><td>تحت العنوان.</td></tr>
+                <tr><td>منتجات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار 1–8</td><td>المنتجات المعروضة بجانب البنر.</td></tr>
+                <tr><td>رابط البنر</td><td class="col-type">رابط متغير</td><td>يُظهر زرًا أسفل البنر؛ تركه فارغًا يخفيه.</td></tr>
+                <tr><td>نص الزر</td><td class="col-type">نص · 24</td><td>الافتراضي «عرض الكل» عند اختيار رابط.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 06 enhanced-square-banners -->
-      <article class="component-slab" id="comp-enhanced-square-banners" data-component-path="home.enhanced-square-banners">
-        <div class="component-slab__head">
-          <span class="component-slab__num">06</span>
-          <h3 class="component-slab__title">صور مربعة (محسنة)</h3>
-        </div>
-        <p class="component-slab__purpose">شبكة بنرات من 1 إلى 5 صور لإبراز الأقسام أو مجموعات الاستثمار والهدايا مع عنوان ووصف قصير ورابط لكل صورة.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/enhanced-square-banners.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن صور مربعة (محسنة) في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن صور مربعة (محسنة)</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>قائمة الصور <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة (1–5)</td><td>أضف من صورة واحدة حتى 5 صور بنر.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل صورة</td></tr>
-              <tr><td>صورة البنر <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>تُقتص لتناسب مساحة العرض، فضع العنصر الرئيسي في المنتصف.</td></tr>
-              <tr><td>الرابط</td><td class="col-type">قائمة روابط</td><td>الوجهة التي ينتقل إليها الزائر عند الضغط على البنر.</td></tr>
-              <tr><td>عنوان رئيسي</td><td class="col-type">نص (متعدد اللغات)</td><td>نص كبير يُعرض على الصورة (حتى 50 حرفًا).</td></tr>
-              <tr><td>نص توضيحي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>يظهر على البطاقات العريضة فقط بخط أصغر (حتى 80 حرفًا).</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> المقاس الأنسب نسبة <span class="num">3:2</span> نحو <span class="num">1200×800</span> بكسل؛ وعند إضافة خمس صور تظهر الثانية بشكل طولي.</p>
-      </article>
+        <!-- 06 enhanced-square-banners -->
+        <article class="component-slab" id="comp-enhanced-square-banners" data-component-path="home.enhanced-square-banners" data-category="media">
+          <figure class="component-preview"><img src="assets/images/components/enhanced-square-banners.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن صور مربعة (محسنة)"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">06</span><h3 class="component-slab__title">صور مربعة (محسنة)</h3></div>
+            <p class="component-slab__purpose">شبكة من 1 إلى 5 بنرات لعرض الأقسام ومجموعات الاستثمار أو الهدايا مع عناوين وروابط.</p>
+            <p class="tip-well">المقاس: <span class="num">1200×800</span> (3:2)؛ مع 5 صور تظهر الثانية طولية.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>قائمة الصور <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة 1–5</td><td>بنرات الشبكة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل صورة</td></tr>
+                <tr><td>صورة البنر <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>3:2 نحو 1200×800 بكسل.</td></tr>
+                <tr><td>الرابط</td><td class="col-type">رابط متغير</td><td>وجهة النقر.</td></tr>
+                <tr><td>عنوان رئيسي</td><td class="col-type">نص · 50</td><td>على الصورة بخط كبير.</td></tr>
+                <tr><td>نص توضيحي</td><td class="col-type">فقرة · 80</td><td>على البطاقات العريضة فقط.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 07 brands -->
-      <article class="component-slab" id="comp-brands" data-component-path="home.brands">
-        <div class="component-slab__head">
-          <span class="component-slab__num">07</span>
-          <h3 class="component-slab__title">الماركات التجارية</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض شعارات الماركات والمصانع التي تتعامل معها بالترتيب الذي تختاره، وتظهر الماركة بلا شعار باسمها المكتوب.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/brands.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن الماركات التجارية في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن الماركات التجارية</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «ماركات نتعامل معها»). اتركه فارغًا لإخفاء العنوان ورابط كل الماركات.</td></tr>
-              <tr><td>الماركات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار متعدد</td><td>اختر الماركات بالترتيب الذي تريده من صفحة الماركات في سلة.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> الأفضل رفع شعار داكن لكل ماركة على خلفية شفافة أو بيضاء داخل صفحة الماركات في لوحة تحكم سلة.</p>
-      </article>
+        <!-- 07 brands -->
+        <article class="component-slab" id="comp-brands" data-component-path="home.brands" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/brands.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن الماركات التجارية"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">07</span><h3 class="component-slab__title">الماركات التجارية</h3></div>
+            <p class="component-slab__purpose">صف شعارات الماركات والمصانع بترتيبك؛ الماركة بلا شعار يظهر اسمها المكتوب.</p>
+            <p class="tip-well">ارفع شعارًا داكنًا على خلفية شفافة أو بيضاء من صفحة الماركات.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي «ماركات نتعامل معها»؛ اتركه فارغًا لإخفائه مع الرابط.</td></tr>
+                <tr><td>الماركات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار متعدد</td><td>بالترتيب المطلوب.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 08 custom-testimonials -->
-      <article class="component-slab" id="comp-custom-testimonials" data-component-path="home.custom-testimonials">
-        <div class="component-slab__head">
-          <span class="component-slab__num">08</span>
-          <h3 class="component-slab__title">شهادات العملاء</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض آراء حقيقية وصلتك من عملائك بعد إذنهم مع تقييم النجوم كما أعطاه العميل (في حين تبقى التقييمات الموثّقة في قسم «آراء العملاء»).</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/custom-testimonials.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن شهادات العملاء في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن شهادات العملاء</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «قالوا عنّا»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>الآراء</td><td class="col-type">مجموعة (1–12)</td><td>الرأي بلا نص أو بلا اسم لا يظهر.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل رأي</td></tr>
-              <tr><td>نص الرأي <span class="field-req">مطلوب</span></td><td class="col-type">فقرة (متعددة اللغات)</td><td>بكلمات العميل كما وصلتك (نص عادي، حتى 280 حرفًا).</td></tr>
-              <tr><td>اسم العميل <span class="field-req">مطلوب</span></td><td class="col-type">نص</td><td>كما يوافق العميل على ظهوره، مثل الاسم الأول وأول حرف من العائلة (حتى 40 حرفًا).</td></tr>
-              <tr><td>تفصيل (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>سطر صغير تحت الاسم مثل المدينة أو ما اشتراه (حتى 40 حرفًا).</td></tr>
-              <tr><td>التقييم (اختياري)</td><td class="col-type">رقم صحيح</td><td>عدد النجوم من 1 إلى 5 كما أعطاه العميل (الافتراضي: 5). اكتب 0 لإخفاء النجوم.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> اختر آراء قصيرة وصادقة ومتقاربة الطول لتظهر الشرائح متوازنة على سطح المكتب والجوال.</p>
-      </article>
+        <!-- 08 custom-testimonials -->
+        <article class="component-slab" id="comp-custom-testimonials" data-component-path="home.custom-testimonials" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/custom-testimonials.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن شهادات العملاء"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">08</span><h3 class="component-slab__title">شهادات العملاء</h3></div>
+            <p class="component-slab__purpose">آراء حقيقية وصلتك من عملائك مع تقييم النجوم (اكتب 0 لإخفاء النجوم).</p>
+            <p class="tip-well">الرأي بلا نص أو بلا اسم لا يظهر؛ اختر آراء متقاربة الطول.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «قالوا عنّا».</td></tr>
+                <tr><td>الآراء</td><td class="col-type">مجموعة 1–12</td><td>شهادات العملاء.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل رأي</td></tr>
+                <tr><td>نص الرأي <span class="field-req">مطلوب</span></td><td class="col-type">فقرة · 280</td><td>بكلمات العميل بعد إذنه.</td></tr>
+                <tr><td>اسم العميل <span class="field-req">مطلوب</span></td><td class="col-type">نص · 40</td><td>بالصيغة التي وافق عليها.</td></tr>
+                <tr><td>تفصيل (اختياري)</td><td class="col-type">نص · 40</td><td>المدينة أو ما اشتراه.</td></tr>
+                <tr><td>التقييم (اختياري)</td><td class="col-type">رقم صحيح</td><td>1 إلى 5 (افتراضي 5)؛ 0 لإخفاء النجوم.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 09 blog -->
-      <article class="component-slab" id="comp-blog" data-component-path="home.blog">
-        <div class="component-slab__head">
-          <span class="component-slab__num">09</span>
-          <h3 class="component-slab__title">المدونة</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض حتى 10 مقالات مختارة من مدونة متجرك بصورتها وتاريخها وكاتبها وعنوانها وملخصها كما هي في صفحة المقالة.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/blog.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن المدونة في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن المدونة</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «مقالات مختارة»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>نص توضيحي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>سطر أو سطران تحت العنوان (حتى 90 حرفًا). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>المقالات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار متعدد (1–10)</td><td>اختر حتى 10 مقالات وتظهر بالترتيب الذي تختاره.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> وحّد نسبة صور أغلفة المقالات في مدونة سلة لتبدو بطاقات الصف متساوية الارتفاع.</p>
-      </article>
+        <!-- 09 blog -->
+        <article class="component-slab" id="comp-blog" data-component-path="home.blog" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/blog.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن المدونة"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">09</span><h3 class="component-slab__title">المدونة</h3></div>
+            <p class="component-slab__purpose">حتى 10 مقالات مختارة بصورتها وتاريخها وكاتبها وملخصها من مدونة سلة.</p>
+            <p class="tip-well">وحّد نسبة صور أغلفة المقالات لتتساوى البطاقات في الارتفاع.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «مقالات مختارة».</td></tr>
+                <tr><td>نص توضيحي</td><td class="col-type">فقرة · 90</td><td>سطر أو سطران تحت العنوان.</td></tr>
+                <tr><td>المقالات <span class="field-req">مطلوب</span></td><td class="col-type">اختيار 1–10</td><td>تظهر بالترتيب الذي تختاره.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 10 faq -->
-      <article class="component-slab" id="comp-faq" data-component-path="home.faq">
-        <div class="component-slab__head">
-          <span class="component-slab__num">10</span>
-          <h3 class="component-slab__title">الأسئلة الشائعة</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض أسئلة وأجوبة مرقّمة وقابلة للفتح لتوضيح سياسات الفواتير والعيار والشحن والاستبدال قبل الشراء.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/faq.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن الأسئلة الشائعة في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن الأسئلة الشائعة</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «قبل أن تطلب»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>الأسئلة</td><td class="col-type">مجموعة (1–10)</td><td>السؤال بلا إجابة لا يظهر، ولا يظهر القسم إن لم يكن فيه سؤال مكتمل.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل سؤال</td></tr>
-              <tr><td>السؤال <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>صياغة واضحة ومباشرة للسؤال (حتى 120 حرفًا).</td></tr>
-              <tr><td>الإجابة <span class="field-req">مطلوب</span></td><td class="col-type">فقرة (متعددة اللغات)</td><td>نص عادي حتى 600 حرف. اضغط Enter لبدء سطر جديد.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> أضف عددًا زوجيًا من الأسئلة (مثل 4 أو 6) لتتوزّع بالتساوي في عمودين على الشاشات العريضة.</p>
-      </article>
+        <!-- 10 faq -->
+        <article class="component-slab" id="comp-faq" data-component-path="home.faq" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/faq.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن الأسئلة الشائعة"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">10</span><h3 class="component-slab__title">الأسئلة الشائعة</h3></div>
+            <p class="component-slab__purpose">أسئلة وأجوبة مرقّمة قابلة للطي عن الفواتير والعيار والشحن والاستبدال.</p>
+            <p class="tip-well">أضف عددًا زوجيًا (4 أو 6) لتتوزّع بالتساوي في عمودين على الكمبيوتر.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «قبل أن تطلب».</td></tr>
+                <tr><td>الأسئلة</td><td class="col-type">مجموعة 1–10</td><td>السؤال بلا إجابة لا يظهر.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل سؤال</td></tr>
+                <tr><td>السؤال <span class="field-req">مطلوب</span></td><td class="col-type">نص · 120</td><td>نص السؤال.</td></tr>
+                <tr><td>الإجابة <span class="field-req">مطلوب</span></td><td class="col-type">فقرة · 600</td><td>Enter لبدء سطر جديد.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 11 about -->
-      <article class="component-slab" id="comp-about" data-component-path="home.about">
-        <div class="component-slab__head">
-          <span class="component-slab__num">11</span>
-          <h3 class="component-slab__title">من نحن</h3>
-        </div>
-        <p class="component-slab__purpose">قسم تعريفي يبرز قصة متجرك وضماناتك مع صورة اختيارية ورابط لصفحة «من نحن» وما يصل إلى ثلاث نقاط مختصرة أسفله.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/about.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن من نحن في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن من نحن</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «عن المتجر»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>النص</td><td class="col-type">فقرة (متعددة اللغات)</td><td>نص عادي حتى 600 حرف. اضغط Enter لبدء سطر جديد.</td></tr>
-              <tr><td>الصورة</td><td class="col-type">صورة</td><td>اتركها فارغة لعرض النص وحده.</td></tr>
-              <tr><td>الرابط (اختياري)</td><td class="col-type">قائمة روابط</td><td>يظهر حين تختار وجهته ويكون له نص.</td></tr>
-              <tr><td>نص الرابط</td><td class="col-type">نص (متعدد اللغات)</td><td>نص الزر (حتى 24 حرفًا، الافتراضي: «اعرف المزيد عنا»).</td></tr>
-              <tr><td>نقاط مختصرة</td><td class="col-type">مجموعة (0–3)</td><td>حتى ثلاث نقاط تظهر تحت النص.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل نقطة</td></tr>
-              <tr><td>العنوان <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان النقطة مثل: عيار مضمون، تغليف فاخر، خدمة بعد الشراء (حتى 32 حرفًا).</td></tr>
-              <tr><td>سطر قصير (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>وصف موجز تحت عنوان النقطة (حتى 120 حرفًا).</td></tr>
-              <tr><td>أيقونة (اختياري)</td><td class="col-type">أيقونة</td><td>تظهر الأيقونات فقط حين يكون لكل النقاط أيقونة.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> استخدم صورة طولية بنسبة <span class="num">4:5</span> نحو <span class="num">1080×1350</span> بكسل مع وضع الموضوع في الوسط؛ تظهر طولية على الجوال وأقرب للمربع على الكمبيوتر.</p>
-      </article>
+        <!-- 11 about -->
+        <article class="component-slab" id="comp-about" data-component-path="home.about" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/about.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن من نحن"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">11</span><h3 class="component-slab__title">من نحن</h3></div>
+            <p class="component-slab__purpose">قصة المتجر وضماناته مع صورة اختيارية ورابط لصفحة تعريفية وما يصل إلى 3 نقاط.</p>
+            <p class="tip-well">المقاس: <span class="num">1080×1350</span> (4:5) مع جعل الموضوع في الوسط.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «عن المتجر».</td></tr>
+                <tr><td>النص</td><td class="col-type">فقرة · 600</td><td>نبذة عن متجرك.</td></tr>
+                <tr><td>الصورة</td><td class="col-type">صورة</td><td>اتركها فارغة لعرض النص وحده.</td></tr>
+                <tr><td>الرابط (اختياري)</td><td class="col-type">رابط متغير</td><td>يظهر مع وجود وجهته ونصه.</td></tr>
+                <tr><td>نص الرابط</td><td class="col-type">نص · 24</td><td>الافتراضي: «اعرف المزيد عنا».</td></tr>
+                <tr><td>نقاط مختصرة</td><td class="col-type">مجموعة 0–3</td><td>حتى 3 نقاط تحت النص.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل نقطة</td></tr>
+                <tr><td>العنوان <span class="field-req">مطلوب</span></td><td class="col-type">نص · 32</td><td>مثل: عيار مضمون.</td></tr>
+                <tr><td>سطر قصير (اختياري)</td><td class="col-type">نص · 120</td><td>شرح موجز.</td></tr>
+                <tr><td>أيقونة (اختياري)</td><td class="col-type">أيقونة</td><td>تظهر حين تملك كل النقاط أيقونة.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 12 guide-steps -->
-      <article class="component-slab" id="comp-guide-steps" data-component-path="home.guide-steps">
-        <div class="component-slab__head">
-          <span class="component-slab__num">12</span>
-          <h3 class="component-slab__title">خطوات إرشادية</h3>
-        </div>
-        <p class="component-slab__purpose">خطوات مرقّمة بالترتيب لشرح قياس الخاتم أو طريقة العناية بالسبائك والمجوهرات، مع زر اختياري يفتح واتساب المتجر.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/guide-steps.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن خطوات إرشادية في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن خطوات إرشادية</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «اعرف مقاس خاتمك بخيط ومسطرة»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>الخطوات</td><td class="col-type">مجموعة (1–6)</td><td>تُرقَّم تلقائيًا بترتيبها. الخطوة بلا عنوان لا تظهر.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل خطوة</td></tr>
-              <tr><td>عنوان الخطوة <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان قصير للخطوة (حتى 60 حرفًا).</td></tr>
-              <tr><td>الشرح (اختياري)</td><td class="col-type">فقرة (متعددة اللغات)</td><td>نص عادي حتى 240 حرفًا.</td></tr>
-              <tr><td>نص زر التواصل</td><td class="col-type">نص (متعدد اللغات)</td><td>يفتح واتساب المتجر المسجّل في إعدادات المتجر ولا يظهر إن لم يكن مسجّلًا (حتى 30 حرفًا). اتركه فارغًا لإخفائه.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> ثلاث خطوات موجزة تعطي أفضل توازن في العرض على الشاشات الكبيرة، وتأكد من تسجيل رقم واتساب في إعدادات متجرك ليظهر الزر.</p>
-      </article>
+        <!-- 12 guide-steps -->
+        <article class="component-slab" id="comp-guide-steps" data-component-path="home.guide-steps" data-category="trust">
+          <figure class="component-preview"><img src="assets/images/components/guide-steps.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن خطوات إرشادية"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">12</span><h3 class="component-slab__title">خطوات إرشادية</h3></div>
+            <p class="component-slab__purpose">خطوات مرقّمة تلقائيًا (كقياس الخاتم أو العناية بالذهب) مع زر واتساب اختياري.</p>
+            <p class="tip-well">ثلاث خطوات مختصرة تعطي أفضل توزيع على الشاشات الكبيرة.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «اعرف مقاس خاتمك بخيط ومسطرة».</td></tr>
+                <tr><td>الخطوات</td><td class="col-type">مجموعة 1–6</td><td>الخطوة بلا عنوان لا تظهر.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل خطوة</td></tr>
+                <tr><td>عنوان الخطوة <span class="field-req">مطلوب</span></td><td class="col-type">نص · 60</td><td>عنوان قصير.</td></tr>
+                <tr><td>الشرح (اختياري)</td><td class="col-type">فقرة · 240</td><td>توضيح الخطوة.</td></tr>
+                <tr><td>نص زر التواصل</td><td class="col-type">نص · 30</td><td>يفتح واتساب المتجر المسجّل فقط.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 13 reels -->
-      <article class="component-slab" id="comp-reels" data-component-path="home.reels">
-        <div class="component-slab__head">
-          <span class="component-slab__num">13</span>
-          <h3 class="component-slab__title">مقاطع قصيرة (ريلز)</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض حتى 10 مقاطع طولية قصيرة (9:16) لإظهار لمعان السبائك والقطع وهي تتحرك؛ عند الضغط يفتح المقطع بملء الشاشة مع الصوت وزر المنتج.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/reels.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن مقاطع قصيرة (ريلز) في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن مقاطع قصيرة (ريلز)</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «لقطات من المتجر»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>المقاطع <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة (1–10)</td><td>حتى 10 مقاطع تظهر بترتيبها.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل مقطع</td></tr>
-              <tr><td>رابط الفيديو <span class="field-req">مطلوب</span></td><td class="col-type">رابط</td><td>رابط يوتيوب (الأفضل Shorts) أو رابط ملف MP4/WebM يبدأ بـ <code>https://</code>. روابط إنستغرام وتيك توك وسناب شات لا تعمل هنا.</td></tr>
-              <tr><td>صورة الغلاف <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>صورة طولية واضحة تظهر قبل التشغيل.</td></tr>
-              <tr><td>وصف قصير (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>اسم المنتج أو كلمات قليلة تظهر تحت المقطع وفي عارض المقاطع (حتى 60 حرفًا).</td></tr>
-              <tr><td>رابط الوصف (اختياري)</td><td class="col-type">قائمة روابط</td><td>مثل المنتج الظاهر في المقطع؛ يظهر زرًا في عارض المقاطع وتحت المقطع حين يكون له وصف.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> لصورة الغلاف استخدم مقاس <span class="num">1080×1920</span> بكسل (9:16)، ولملفات الفيديو المباشرة استخدم <span class="num">720×1280</span> بكسل بحجم أقل من <span class="num">8</span> ميغابايت لتعمل المعاينة الصامتة بسرعة.</p>
-      </article>
+        <!-- 13 reels -->
+        <article class="component-slab" id="comp-reels" data-component-path="home.reels" data-category="interactive">
+          <figure class="component-preview"><img src="assets/images/components/reels.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن مقاطع قصيرة (ريلز)"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">13</span><h3 class="component-slab__title">مقاطع قصيرة (ريلز)</h3></div>
+            <p class="component-slab__purpose">حتى 10 مقاطع طولية (9:16) تُفتح بملء الشاشة مع الصوت ورابط المنتج الظاهر.</p>
+            <p class="tip-well">الغلاف: <span class="num">1080×1920</span> · ملف MP4/WebM: <span class="num">720×1280</span> وأقل من <span class="num">8</span> ميغابايت.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «لقطات من المتجر».</td></tr>
+                <tr><td>المقاطع <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة 1–10</td><td>بترتيب الإضافة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل مقطع</td></tr>
+                <tr><td>رابط الفيديو <span class="field-req">مطلوب</span></td><td class="col-type">رابط</td><td>يوتيوب/Shorts أو ملف MP4/WebM عبر <code>https://</code> فقط.</td></tr>
+                <tr><td>صورة الغلاف <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>طولية 9:16 (1080×1920).</td></tr>
+                <tr><td>وصف قصير (اختياري)</td><td class="col-type">نص · 60</td><td>يظهر تحت المقطع وفي العارض.</td></tr>
+                <tr><td>رابط الوصف (اختياري)</td><td class="col-type">رابط متغير</td><td>رابط المنتج أو الصفحة.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 14 shop-the-set -->
-      <article class="component-slab" id="comp-shop-the-set" data-component-path="home.shop-the-set">
-        <div class="component-slab__head">
-          <span class="component-slab__num">14</span>
-          <h3 class="component-slab__title">تسوّق الإطلالة (صورة بنقاط)</h3>
-        </div>
-        <p class="component-slab__purpose">صورة واحدة تظهر فيها عدة منتجات، فوق كل منتج نقطة مرقّمة تفتح عرضه السريع، وبجانبها قائمة المنتجات مع زر «أضف الكل إلى السلة».</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/shop-the-set.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن تسوّق الإطلالة (صورة بنقاط) في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن تسوّق الإطلالة (صورة بنقاط)</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «كل ما في الصورة متاح»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>وصف قصير (اختياري)</td><td class="col-type">نص (متعدد اللغات)</td><td>سطر يظهر تحت العنوان (حتى 90 حرفًا).</td></tr>
-              <tr><td>الصورة <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>صورة واضحة تجمع القطع المراد ربطها بنقاط.</td></tr>
-              <tr><td>النقاط <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة (1–6)</td><td>حتى 6 نقاط. نقطتان على منتج واحد تأخذان الرقم نفسه.</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل نقطة</td></tr>
-              <tr><td>المنتج <span class="field-req">مطلوب</span></td><td class="col-type">قائمة منسدلة</td><td>المنتج الظاهر عند هذه النقطة.</td></tr>
-              <tr><td>الموضع الأفقي (% من يمين الصورة)</td><td class="col-type">رقم صحيح</td><td>0 عند الحافة اليمنى، 100 عند اليسرى، والافتراضي 50.</td></tr>
-              <tr><td>الموضع الرأسي (% من أعلى الصورة)</td><td class="col-type">رقم صحيح</td><td>0 أعلى الصورة، 100 أسفلها، والافتراضي 50.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> استخدم صورة طولية بنسبة <span class="num">4:5</span> نحو <span class="num">1200×1500</span> بكسل، واترك فارق <span class="num">10</span> على الأقل بين أي نقطتين لتسهل لمسة العميل.</p>
-      </article>
+        <!-- 14 shop-the-set -->
+        <article class="component-slab" id="comp-shop-the-set" data-component-path="home.shop-the-set" data-category="interactive">
+          <figure class="component-preview"><img src="assets/images/components/shop-the-set.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن تسوّق الإطلالة (صورة بنقاط)"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">14</span><h3 class="component-slab__title">تسوّق الإطلالة (صورة بنقاط)</h3></div>
+            <p class="component-slab__purpose">صورة واحدة بنقاط مرقّمة على كل قطعة تفتح العرض السريع مع زر «أضف الكل إلى السلة».</p>
+            <p class="tip-well">المقاس: <span class="num">1200×1500</span> (4:5) · اترك فارق <span class="num">10</span> بين النقاط.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «كل ما في الصورة متاح».</td></tr>
+                <tr><td>وصف قصير (اختياري)</td><td class="col-type">نص · 90</td><td>سطر تحت العنوان.</td></tr>
+                <tr><td>الصورة <span class="field-req">مطلوب</span></td><td class="col-type">صورة</td><td>طولية 4:5 نحو 1200×1500.</td></tr>
+                <tr><td>النقاط <span class="field-req">مطلوب</span></td><td class="col-type">مجموعة 1–6</td><td>حتى 6 نقاط مرقّمة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل نقطة</td></tr>
+                <tr><td>المنتج <span class="field-req">مطلوب</span></td><td class="col-type">قائمة</td><td>المنتج عند هذه النقطة.</td></tr>
+                <tr><td>الموضع الأفقي (% من يمين الصورة)</td><td class="col-type">رقم صحيح</td><td>0 يمين، 100 يسار، 50 وسط.</td></tr>
+                <tr><td>الموضع الرأسي (% من أعلى الصورة)</td><td class="col-type">رقم صحيح</td><td>0 أعلى، 100 أسفل، 50 وسط.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
 
-      <!-- 15 branches -->
-      <article class="component-slab" id="comp-branches" data-component-path="home.branches">
-        <div class="component-slab__head">
-          <span class="component-slab__num">15</span>
-          <h3 class="component-slab__title">فروعنا</h3>
-        </div>
-        <p class="component-slab__purpose">يعرض فروع متجرك المسجّلة في سلة تلقائيًا مع حالة الدوام والخريطة عند الطلب، أو الفروع المكتوبة يدويًا فقط إن أضفتها هنا.</p>
-        <figure class="component-preview">
-          <img src="assets/images/components/branches.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن فروعنا في ثيم سبيكة">
-        </figure>
-        <div class="table-wrap">
-          <table>
-            <caption>حقول مكوّن فروعنا</caption>
-            <thead>
-              <tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ماذا تُدخل</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>عنوان القسم (حتى 40 حرفًا، الافتراضي: «زورونا في فروعنا»). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>نص توضيحي</td><td class="col-type">فقرة (متعددة اللغات)</td><td>سطر أو سطران تحت العنوان (حتى 90 حرفًا). اتركه فارغًا لإخفائه.</td></tr>
-              <tr><td>فروع مكتوبة يدويًا (اختياري)</td><td class="col-type">مجموعة (0–12)</td><td>اتركها فارغة لعرض فروع متجرك من سلة. إن أضفت فروعًا هنا عُرضت هي فقط (الفرع بلا اسم لا يظهر).</td></tr>
-              <tr class="row-group"><td colspan="3">الحقول داخل كل فرع يدوي</td></tr>
-              <tr><td>اسم الفرع <span class="field-req">مطلوب</span></td><td class="col-type">نص (متعدد اللغات)</td><td>اسم الفرع (1–60 حرفًا).</td></tr>
-              <tr><td>المدينة</td><td class="col-type">نص (متعدد اللغات)</td><td>تُستخدم للتصفية حسب المدينة (حتى 30 حرفًا).</td></tr>
-              <tr><td>العنوان</td><td class="col-type">نص (متعدد اللغات)</td><td>الحي أو الشارع أو المجمع (حتى 120 حرفًا).</td></tr>
-              <tr><td>الدوام</td><td class="col-type">نص (متعدد اللغات)</td><td>نص حر يظهر كما تكتبه (حتى 80 حرفًا).</td></tr>
-              <tr><td>الهاتف</td><td class="col-type">نص</td><td>رقم هاتف الفرع (حتى 20 حرفًا).</td></tr>
-              <tr><td>واتساب</td><td class="col-type">نص</td><td>الرقم مع مفتاح الدولة مثل <code>9665XXXXXXXX</code> (حتى 20 حرفًا).</td></tr>
-              <tr><td>رابط الخريطة</td><td class="col-type">رابط</td><td>انسخ رابط مشاركة موقع الفرع من خرائط Google.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="tip-well"><strong>نصيحة عملية:</strong> اترك قائمة الفروع اليدوية فارغة إذا كانت فروعك مضافة في سلة، ليظهر الدوام الأسبوعي وحالة «مفتوح / مغلق» وخريطة Google التي لا تُحمَّل إلا عند نقر العميل.</p>
-      </article>
+        <!-- 15 branches -->
+        <article class="component-slab" id="comp-branches" data-component-path="home.branches" data-category="interactive">
+          <figure class="component-preview"><img src="assets/images/components/branches.webp" width="1200" height="580" loading="lazy" alt="معاينة مكوّن فروعنا"></figure>
+          <div class="component-slab__body">
+            <div class="component-slab__head"><span class="component-slab__num">15</span><h3 class="component-slab__title">فروعنا</h3></div>
+            <p class="component-slab__purpose">يعرض فروع متجرك المسجّلة في سلة تلقائيًا مع الدوام وخريطة تُحمَّل عند الطلب، أو فروعًا يدوية.</p>
+            <p class="tip-well">اترك الفروع اليدوية فارغة لجلب فروع سلة وحالة «مفتوح / مغلق» تلقائيًا.</p>
+          </div>
+          <details class="fields-drawer">
+            <summary>حقول المكوّن</summary>
+            <div class="fields-drawer__body">
+              <div class="table-wrap"><table><thead><tr><th scope="col">الحقل</th><th scope="col">النوع</th><th scope="col">ملاحظة</th></tr></thead><tbody>
+                <tr><td>العنوان</td><td class="col-type">نص · 40</td><td>الافتراضي: «زورونا في فروعنا».</td></tr>
+                <tr><td>نص توضيحي</td><td class="col-type">فقرة · 90</td><td>سطر أو سطران تحت العنوان.</td></tr>
+                <tr><td>فروع مكتوبة يدويًا (اختياري)</td><td class="col-type">مجموعة 0–12</td><td>إضافتها تستبدل فروع سلة.</td></tr>
+                <tr class="row-group"><td colspan="3">داخل كل فرع يدوي</td></tr>
+                <tr><td>اسم الفرع <span class="field-req">مطلوب</span></td><td class="col-type">نص · 60</td><td>الفرع بلا اسم لا يظهر.</td></tr>
+                <tr><td>المدينة</td><td class="col-type">نص · 30</td><td>للتصفية حسب المدينة.</td></tr>
+                <tr><td>العنوان</td><td class="col-type">نص · 120</td><td>الحي أو الشارع أو المجمع.</td></tr>
+                <tr><td>الدوام</td><td class="col-type">نص · 80</td><td>يظهر كما تكتبه.</td></tr>
+                <tr><td>الهاتف</td><td class="col-type">نص · 20</td><td>رقم الاتصال.</td></tr>
+                <tr><td>واتساب</td><td class="col-type">نص · 20</td><td>مثل <code>9665XXXXXXXX</code>.</td></tr>
+                <tr><td>رابط الخريطة</td><td class="col-type">رابط</td><td>رابط مشاركة خرائط Google.</td></tr>
+              </tbody></table></div>
+            </div>
+          </details>
+        </article>
+      </div>
     </section>
 
-    <!-- 04. المقاسات الموصى بها للصور -->
+    <!-- Recommended Image Sizes -->
     <section class="vault-section" id="image-sizes" aria-labelledby="h-image-sizes">
       <div class="section-bar">
         <div class="section-bar__heading">
-          <span class="section-bar__num">04</span>
-          <h2 id="h-image-sizes">المقاسات الموصى بها للصور</h2>
+          <span class="section-bar__num">05</span>
+          <h2 id="h-image-sizes">مقاسات الصور</h2>
         </div>
-        <p class="section-bar__lead">ملخص موحّد لجميع المقاسات والنسب المذكورة داخل أوصاف الحقول في ملف تعريف ثيم سبيكة.</p>
+        <p class="section-bar__lead">كل مقاس ونسبة من أوصاف الحقول داخل ملف تعريف ثيم سبيكة.</p>
       </div>
       <div class="sizes-table-slab">
         <div class="table-wrap">
-          <table>
+          <table class="sizes-table">
             <caption>مرجع مقاسات الصور ومقاطع الفيديو</caption>
             <thead>
-              <tr>
-                <th scope="col">القسم</th>
-                <th scope="col">الحقل</th>
-                <th scope="col">المقاس (بكسل)</th>
-                <th scope="col">النسبة</th>
-                <th scope="col">ملاحظات</th>
-              </tr>
+              <tr><th scope="col">القسم</th><th scope="col">الحقل</th><th scope="col">المقاس (بكسل)</th><th scope="col">النسبة</th><th scope="col">ملاحظة</th></tr>
             </thead>
             <tbody>
-              <tr><td>التسويق والتواصل</td><td>الصورة (اختيارية) — نافذة الخصم</td><td class="dim-cell">800×1000</td><td class="dim-cell">4:5</td><td>اختيارية وتظهر داخل نافذة الخصم.</td></tr>
-              <tr><td>صور متحركة (محسنة)</td><td>صورة البنر</td><td class="dim-cell">1920×800</td><td class="dim-cell">12:5</td><td>ضع العنصر الرئيسي في الثلث الأوسط.</td></tr>
-              <tr><td>صور متحركة (محسنة)</td><td>صورة الجوال (اختياري)</td><td class="dim-cell">1080×810</td><td class="dim-cell">4:3</td><td>تُعرض على شاشات الجوال بدل الصورة الرئيسية.</td></tr>
-              <tr><td>مربعات التصنيفات</td><td>الصورة (الروابط المخصصة)</td><td class="dim-cell">600×600</td><td class="dim-cell">1:1</td><td>بخلفية بيضاء أو شفافة، ولكل العناصر معًا.</td></tr>
-              <tr><td>منتجات مع بنر جانبي</td><td>صورة الخلفية</td><td class="dim-cell">1200×1200</td><td class="dim-cell">1:1</td><td>تُقتص طوليًا على الشاشات العريضة و4:3 على الجوال.</td></tr>
-              <tr><td>صور مربعة (محسنة)</td><td>صورة البنر</td><td class="dim-cell">1200×800</td><td class="dim-cell">3:2</td><td>عند إضافة خمس صور تظهر الثانية بشكل طولي.</td></tr>
-              <tr><td>من نحن</td><td>الصورة</td><td class="dim-cell">1080×1350</td><td class="dim-cell">4:5</td><td>اجعل الموضوع في الوسط.</td></tr>
-              <tr><td>مقاطع قصيرة (ريلز)</td><td>رابط الفيديو (ملف مباشر)</td><td class="dim-cell">720×1280</td><td class="dim-cell">9:16</td><td>ملف MP4 أو WebM عبر <code>https://</code> أقل من 8 ميغابايت.</td></tr>
-              <tr><td>مقاطع قصيرة (ريلز)</td><td>صورة الغلاف</td><td class="dim-cell">1080×1920</td><td class="dim-cell">9:16</td><td>طولية ومطلوبة قبل التشغيل.</td></tr>
-              <tr><td>تسوّق الإطلالة (صورة بنقاط)</td><td>الصورة</td><td class="dim-cell">1200×1500</td><td class="dim-cell">4:5</td><td>بنسبة أخرى يُقص الزائد وتبقى النقاط في أماكنها.</td></tr>
+              <tr><td>التسويق والتواصل</td><td>الصورة (اختيارية) — نافذة الخصم</td><td class="dim-cell">800×1000</td><td class="dim-cell">4:5</td><td>اختيارية داخل النافذة.</td></tr>
+              <tr><td>صور متحركة (محسنة)</td><td>صورة البنر</td><td class="dim-cell">1920×800</td><td class="dim-cell">12:5</td><td>العنصر الرئيسي في الثلث الأوسط.</td></tr>
+              <tr><td>صور متحركة (محسنة)</td><td>صورة الجوال (اختياري)</td><td class="dim-cell">1080×810</td><td class="dim-cell">4:3</td><td>بديل للجوال.</td></tr>
+              <tr><td>مربعات التصنيفات</td><td>الصورة (الروابط المخصصة)</td><td class="dim-cell">600×600</td><td class="dim-cell">1:1</td><td>خلفية بيضاء أو شفافة.</td></tr>
+              <tr><td>منتجات مع بنر جانبي</td><td>صورة الخلفية</td><td class="dim-cell">1200×1200</td><td class="dim-cell">1:1</td><td>الموضوع في المنتصف.</td></tr>
+              <tr><td>صور مربعة (محسنة)</td><td>صورة البنر</td><td class="dim-cell">1200×800</td><td class="dim-cell">3:2</td><td>الثانية طولية مع 5 صور.</td></tr>
+              <tr><td>من نحن</td><td>الصورة</td><td class="dim-cell">1080×1350</td><td class="dim-cell">4:5</td><td>الموضوع في الوسط.</td></tr>
+              <tr><td>مقاطع قصيرة (ريلز)</td><td>رابط الفيديو (ملف مباشر)</td><td class="dim-cell">720×1280</td><td class="dim-cell">9:16</td><td>MP4/WebM أقل من 8 ميغابايت.</td></tr>
+              <tr><td>مقاطع قصيرة (ريلز)</td><td>صورة الغلاف</td><td class="dim-cell">1080×1920</td><td class="dim-cell">9:16</td><td>مطلوبة قبل التشغيل.</td></tr>
+              <tr><td>تسوّق الإطلالة (صورة بنقاط)</td><td>الصورة</td><td class="dim-cell">1200×1500</td><td class="dim-cell">4:5</td><td>النقاط تبقى في مواضعها.</td></tr>
             </tbody>
           </table>
         </div>
-        <div class="well-block">
-          <ul>
-            <li><strong>صور بطاقات المنتجات:</strong> يدعم الإعداد مربعة (1:1)، مستطيلة أفقية (4:3)، وطولية (3:4) دون اشتراط أبعاد بكسل ثابتة.</li>
-            <li><strong>الشعار البديل:</strong> يُفضَّل رفع نسخة فاتحة لتظهر بوضوح فوق صورة الواجهة وفي التذييل الداكن وفي الوضع الداكن.</li>
-            <li><strong>شعارات الماركات:</strong> يُفضَّل شعار داكن على خلفية شفافة أو بيضاء داخل صفحة الماركات في سلة.</li>
-          </ul>
+        <div class="sizes-notes">
+          <div class="sizes-note-card"><strong>بطاقات المنتجات</strong>1:1 مربعة، 4:3 أفقية، أو 3:4 طولية.</div>
+          <div class="sizes-note-card"><strong>الشعار البديل</strong>نسخة فاتحة للوضع الداكن والواجهة والتذييل الداكن.</div>
+          <div class="sizes-note-card"><strong>شعارات الماركات</strong>شعار داكن على خلفية شفافة أو بيضاء.</div>
         </div>
       </div>
     </section>
 
-    <!-- 05. الأسئلة الشائعة -->
+    <!-- FAQ: Compact 2-Column Grid -->
     <section class="vault-section" id="faq" aria-labelledby="h-faq">
       <div class="section-bar">
         <div class="section-bar__heading">
-          <span class="section-bar__num">05</span>
+          <span class="section-bar__num">06</span>
           <h2 id="h-faq">الأسئلة الشائعة</h2>
         </div>
-        <p class="section-bar__lead">إجابات موثّقة من إعدادات ثيم سبيكة وكوده الفعلي فقط.</p>
+        <p class="section-bar__lead">إجابات مباشرة من إعدادات الثيم وكوده الفعلي.</p>
       </div>
-      <div class="faq-stack">
+      <div class="faq-grid">
         <details class="faq-slab">
           <summary>كيف أغيّر لون المتجر الأساسي وخطه؟</summary>
-          <div class="faq-slab__body">
-            <p>يتبع ثيم سبيكة لون متجرك الأساسي وخطه تلقائيًا من إعدادات المتجر في سلة، ويستخدم لونك كتعبئة للأزرار الأساسية والعناصر النشطة دون أن يحوّل النصوص أو الأسعار إلى لون قد يضعف وضوحها.</p>
-          </div>
+          <div class="faq-slab__body"><p>يتبع الثيم لون متجرك وخطه تلقائيًا من إعدادات سلة، ويستخدم اللون كتعبئة للأزرار الأساسية والعناصر النشطة فقط.</p></div>
         </details>
-
         <details class="faq-slab">
           <summary>هل أستطيع إلغاء قص الزاوية أو تغيير العلامة تحت العناوين؟</summary>
-          <div class="faq-slab__body">
-            <p>نعم. من مجموعة «الألوان والزوايا» أوقف خيار «قص زاوية الصور والأزرار» لتظهر الصور وزر الشراء بزوايا مربعة كاملة. ومن خيار «العلامة تحت العناوين» اختر بين «شريط مشطوف» أو «خط» أو «بدون».</p>
-          </div>
+          <div class="faq-slab__body"><p>نعم، من «الألوان والزوايا»: أوقف «قص زاوية الصور والأزرار» للزوايا المربعة، واختر من «العلامة تحت العناوين» (شريط مشطوف، خط، أو بدون).</p></div>
         </details>
-
         <details class="faq-slab">
           <summary>كيف يعمل الوضع الداكن والشعار البديل؟</summary>
-          <div class="faq-slab__body">
-            <p>من خيار «وضع الألوان» اختر «فاتح» أو «داكن» أو «تلقائي مع زر» الذي يتبع إعداد جهاز الزائر ويعرض له زر تبديل في رأس الصفحة. ارفع نسخة فاتحة من شعارك في «شعار بديل» لتظهر بوضوح في الوضع الداكن وفوق صورة الواجهة وفي تذييل الصفحة الداكن.</p>
-          </div>
+          <div class="faq-slab__body"><p>من «وضع الألوان» اختر فاتح أو داكن أو تلقائي مع زر. ارفع نسخة فاتحة في «شعار بديل» للوضع الداكن والتذييل الداكن وفوق صورة الواجهة.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>كيف أضيف شريط الإعلانات العلوي أو أخفيه أو أغيّر سرعته؟</summary>
-          <div class="faq-slab__body">
-            <p>من مجموعة «رأس الصفحة وشريط الإعلانات» افتح «أسطر شريط الإعلانات» وأضف حتى 8 أسطر (حتى 60 حرفًا للسطر مع رابط اختياري). يتحرك الشريط تلقائيًا فقط إذا كانت الأسطر أطول من عرض الشاشة ويستطيع الزائر إيقافه، وتضبط سرعته من «سرعة حركة شريط الإعلانات» (بطيئة، متوسطة، سريعة). لحذف الشريط وإخفائه امسح جميع الأسطر.</p>
-          </div>
+          <summary>كيف أتحكم في شريط الإعلانات العلوي؟</summary>
+          <div class="faq-slab__body"><p>أضف حتى 8 أسطر في «أسطر شريط الإعلانات» وحدّد سرعته من «سرعة حركة شريط الإعلانات». يتحرك فقط عند تجاوز العرض، وامسح الأسطر لإخفائه.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>كيف أُظهر وزن القطعة على بطاقة المنتج؟</summary>
-          <div class="faq-slab__body">
-            <p>فعّل خيار «وزن المنتج في البطاقة» داخل مجموعة «بطاقات المنتجات» (يكون متوقفًا افتراضيًا). يظهر الوزن أسفل اسم المنتج متى كان مسجلًا مع وحدته في بيانات المنتج داخل لوحة تحكم سلة.</p>
-          </div>
+          <summary>كيف أُظهر وزن القطعة على البطاقة؟</summary>
+          <div class="faq-slab__body"><p>فعّل «وزن المنتج في البطاقة» داخل «بطاقات المنتجات»؛ يظهر الوزن أسفل اسم المنتج متى كان مسجلًا مع وحدته في سلة.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>لماذا يختفي أحد مكونات الصفحة الرئيسية بعد إضافته؟</summary>
-          <div class="faq-slab__body">
-            <p>يُخفي سبيكة المكونات التي لا تحتوي على محتوى مكتمل تلقائيًا. أمثلة: «عروض لفترة محدودة» يختفي إن لم يوجد منتج مخفّض، «الأسئلة الشائعة» يشترط سؤالًا وإجابة معًا، «من نحن» يحتاج نصًا أو نقطة واحدة، «فروعنا» يختفي بلا فروع، «مقاطع قصيرة (ريلز)» يشترط رابط فيديو صالحًا وصورة غلاف، و«مربعات التصنيفات» المخصصة تُخفي العنصر الذي بلا رابط.</p>
-          </div>
+          <summary>لماذا يختفي مكوّن بعد إضافته للرئيسية؟</summary>
+          <div class="faq-slab__body"><p>يُخفي سبيكة المكونات الفارغة تلقائيًا: العروض بلا منتج مخفّض، الأسئلة بلا إجابة، الريلز بلا فيديو وغلاف، والفروع بلا بيانات.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>ما متطلبات فيديوهات مكوّن «مقاطع قصيرة (ريلز)»؟</summary>
-          <div class="faq-slab__body">
-            <p>يدعم المكوّن روابط يوتيوب (والأفضل Shorts) أو روابط ملفات فيديو مباشرة بصيغة MP4 أو WebM تبدأ بـ <code>https://</code> بمقاس مقترح 720×1280 وحجم أقل من 8 ميغابايت، مع صورة غلاف طولية مطلوبة بمقاس 1080×1920 (9:16). روابط إنستغرام وتيك توك وسناب شات لا تعمل هنا.</p>
-          </div>
+          <summary>ما متطلبات فيديوهات الريلز؟</summary>
+          <div class="faq-slab__body"><p>روابط يوتيوب (الأفضل Shorts) أو ملفات MP4/WebM عبر <code>https://</code> (مقترح 720×1280 وأقل من 8 ميغابايت) مع غلاف 1080×1920. روابط إنستغرام وتيك توك وسناب شات غير مدعومة.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>كيف تعمل نافذة الخصم ومتى تظهر للزوار؟</summary>
-          <div class="faq-slab__body">
-            <p>أدخل كود كوبون موجود مسبقًا في التسويق &gt; الكوبونات لأن الثيم يعرض الكود للنسخ فقط ولا ينشئه. تفتح النافذة بعد تفاعل الزائر مع الصفحة بمدة 6 ثوانٍ، وتظهر مرة واحدة لكل زائر وتُعاد إن غيّرت الكود، كما تُحجب داخل صفحات السلة والشكر والحساب والولاء وتسجيل الخروج.</p>
-          </div>
+          <summary>كيف تعمل نافذة الخصم؟</summary>
+          <div class="faq-slab__body"><p>تعرض كودًا موجودًا في التسويق &gt; الكوبونات بعد 6 ثوانٍ من تفاعل الزائر، مرة واحدة لكل زائر (وتُعاد عند تغيير الكود)، وتُحجب في السلة والشكر والحساب والولاء.</p></div>
         </details>
-
         <details class="faq-slab">
-          <summary>كيف أعرض فروع متجري في مكوّن «فروعنا»؟</summary>
-          <div class="faq-slab__body">
-            <p>اترك «فروع مكتوبة يدويًا (اختياري)» فارغة ليعرض الثيم فروع متجرك المسجّلة في سلة تلقائيًا مع دوام الأسبوع وخريطة Google التي لا تُحمَّل إلا عند نقر العميل. وإذا أضفت فروعًا يدوية تُعرض هي فقط بدل فروع سلة.</p>
-          </div>
+          <summary>كيف أعرض فروع متجري؟</summary>
+          <div class="faq-slab__body"><p>اترك «فروع مكتوبة يدويًا (اختياري)» فارغة لجلب فروع سلة والدوام والخريطة عند النقر. إضافة أي فرع يدوي تستبدل فروع سلة.</p></div>
         </details>
-
         <details class="faq-slab">
           <summary>كيف يظهر زر تغيير اللغة والعملة؟</summary>
-          <div class="faq-slab__body">
-            <p>يظهر زر اللغة والعملة في رأس الصفحة تلقائيًا متى كان تعدد اللغات أو تعدد العملات مفعّلًا في إعدادات متجرك على سلة، ولا يحتاج إلى إعداد خاص داخل الثيم.</p>
-          </div>
+          <div class="faq-slab__body"><p>يظهر في رأس الصفحة تلقائيًا متى كان تعدد اللغات أو العملات مفعّلًا في إعدادات متجرك على سلة.</p></div>
         </details>
       </div>
     </section>
 
-    <!-- 06. الدعم الفني -->
+    <!-- Support: Single bullion-gold button ONLY on WhatsApp -->
     <section class="vault-section" id="support" aria-labelledby="h-support">
       <div class="section-bar">
         <div class="section-bar__heading">
-          <span class="section-bar__num">06</span>
+          <span class="section-bar__num">07</span>
           <h2 id="h-support">الدعم الفني</h2>
         </div>
-        <p class="section-bar__lead">لأي استفسار أثناء تثبيت ثيم سبيكة أو تخصيصه، تواصل معنا عبر إحدى القناتين الرسميتين.</p>
+        <p class="section-bar__lead">قناتان رسميتان فقط للمساعدة في تثبيت ثيم سبيكة وتخصيصه.</p>
       </div>
       <div class="support-grid">
         <div class="support-slab">
           <h3>واتساب</h3>
-          <p>القناة الأسرع للأسئلة المباشرة ومشاركة لقطات الشاشة أثناء إعداد المتجر.</p>
+          <p>الأسرع للأسئلة المباشرة ومشاركة لقطات الشاشة.</p>
           <span class="support-slab__value">+966 53 082 0588</span>
           <div class="support-slab__actions">
             <a class="btn btn--gold" href="https://wa.me/966530820588" target="_blank" rel="noopener noreferrer">افتح محادثة واتساب</a>
@@ -1156,7 +876,7 @@
         </div>
         <div class="support-slab">
           <h3>البريد الإلكتروني</h3>
-          <p>للاستفسارات التفصيلية أو إرسال عدة مرفقات وصور للملاحظات التقنية.</p>
+          <p>للملاحظات التفصيلية وإرفاق عدة صور.</p>
           <span class="support-slab__value">tech@valantica.com</span>
           <div class="support-slab__actions">
             <a class="btn btn--vault btn--sm" href="mailto:tech@valantica.com?subject=%D8%AF%D8%B9%D9%85%20%D8%AB%D9%8A%D9%85%20%D8%B3%D8%A8%D9%8A%D9%83%D8%A9">إرسال بريد</a>
@@ -1176,7 +896,7 @@
       <span class="vault-footer__brand">ثيم سبيكة</span>
       <div class="vault-footer__meta">
         <span>الإصدار <strong>0.1.0</strong></span>
-        <span>آخر تحديث: <strong>29 ديسمبر 2026</strong></span>
+        <span>آخر تحديث: <strong>30 ديسمبر 2026</strong></span>
       </div>
     </div>
   </footer>
